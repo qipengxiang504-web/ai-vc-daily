@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>赛道基准画像：算力芯片与互联硬件（`ai_core.compute_chips`） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../../../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../../../index.html">今日日报</a>
+        <a class="nav-link " href="../../../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../../../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../../../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../../../funding.html">融资台账</a>
+        <a class="nav-link " href="../../../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="ai_corecompute_chips">赛道基准画像：算力芯片与互联硬件（<code>ai_core.compute_chips</code>）</h1>
+<ul>
+<li><strong>所属主赛道</strong>：<code>AI Core</code></li>
+<li><strong>当前成熟度定性</strong>：<span class="badge badge-viable">近期可行</span>（通用 GPU 对初创已成红海，但 <strong>光互联/1.6T 与 CPO、定制 ASIC/推理芯片、液冷与供电、国产算力替代</strong> 处于确定性极高的核心兑现期）</li>
+<li><strong>建档日期 / 最近校准日期</strong>：<code>2026-12-11</code></li>
+<li><strong>核心依据研报</strong>：NVIDIA FY26/Q3 FY27 财报、Goldman Sachs 2026、IEA <em>Energy and AI</em>、Epoch AI、SemiAnalysis、TrendForce、中国大基金三期与 BIS 2026.11 新规</li>
+</ul>
+<hr />
+<h2 id="_1">一、时序起源与演进脉络</h2>
+<h3 id="11">1.1 起源与触发条件</h3>
+<ul>
+<li><strong>上游触发</strong>：万亿参数训练与长思维链 Agent 推理驱动算力需求按年 4–5 倍指数扩张，传统通用 CPU 与机架级铜缆/风冷数据中心彻底失效。</li>
+<li><strong>解决的核心旧问题</strong>：持续突破单卡算力上限，进而依次攻克大规模集群扩展中的<strong>内存墙（HBM）、先进封装墙（CoWoS）、互联墙（铜退光进）、散热墙（液冷）与电力墙（GW 级供电）</strong>。</li>
+</ul>
+<h3 id="12-3-2024-2026">1.2 近 3 年代际演进与瓶颈转移（2024 → 2026）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年份</th>
+<th>当年主流范式与里程碑事件</th>
+<th>解决的关键瓶颈</th>
+<th>暴露出的下一代新瓶颈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2024</code></td>
+<td>Hopper 集群普及，NVIDIA 数据中心 FY25 营收破 1,152 亿美元；大基金三期（3,440 亿）成立</td>
+<td>缓解初期单卡极度短缺，建成十万卡级训练集群</td>
+<td>TSMC CoWoS 封装与 HBM 供给成产能瓶颈；单机柜功耗逼近风冷极限</td>
+</tr>
+<tr>
+<td><code>2025</code></td>
+<td>Blackwell 放量；云巨头加速定制 ASIC（TPU/Trainium/MTIA）；推理流量抬头</td>
+<td>大幅提升集群互联带宽与推理性价比；AI 数据中心开始向液冷切换</td>
+<td>铜缆互联触及距离与功耗上限；北美电网并网队列与变压器交期暴雷</td>
+</tr>
+<tr>
+<td><code>2026（当下）</code></td>
+<td><strong>Vera Rubin（NVL72）首发</strong>，NVIDIA Q3 FY27 单季数据中心达 <strong>1,076 亿美元（+110%）</strong>；四大云厂 CapEx 冲至 <strong>7,200–7,600 亿美元</strong>；单园区跨过 <strong>1 GW</strong>；800G/1.6T 光模块爆发并向 CPO 演进；BIS 11 月封堵远程算力与五国转运</td>
+<td>支撑百万卡级超大集群与千万亿级 Agent Token 吞吐</td>
+<td>① 电网/GW 级能源成绝对硬约束（2030 单次训练或达 4–16 GW）；② DRAM/HBM 产能虹吸反噬消费电子；③ 中国先进制造与生态替代进入攻坚深水区</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="13">1.3 跨赛道生态因果位置</h3>
+<ul>
+<li><strong>上游依赖</strong>：光刻设备（ASML）、先进制程与封装（TSMC CoWoS/COUPE）、HBM（SK 海力士/美光/国产长鑫）、光芯片（InP/硅光）、电力与核能。</li>
+<li><strong>下游赋能</strong>：本赛道的“每瓦特 Token 吞吐量”直接决定全球模型推理价格曲线，从而控制 <code>agents_workflows</code>、<code>enterprise_apps</code>、<code>ai4s</code> 与 <code>ai4ss</code> 的商业化进度。</li>
+</ul>
+<hr />
+<h2 id="_2">二、市场容量与需求驱动</h2>
+<ul>
+<li><strong>资本开支锚点</strong>：2026 年美国四大云厂 CapEx 达 <strong>7,200–7,600 亿美元</strong>，高盛预测全球 AI 基础设施年投入突破 <strong>1 万亿美元</strong>（2025–2030 四巨头累计达 5.3 万亿美元）；NVIDIA 自身供应链承诺达 <strong>3,900 亿美元</strong>。</li>
+<li><strong>能耗刚性拉动</strong>：IEA 预测 2030 年全球数据中心用电翻倍至 <strong>945 TWh</strong>，液冷、电源管理（Vertiv 等）与表后微电网成为高确定性刚需。</li>
+</ul>
+<hr />
+<h2 id="_3">三、技术路线对比与当前核心瓶颈</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>技术环节</th>
+<th>主流/替代路线</th>
+<th>核心优势</th>
+<th>当前瓶颈</th>
+<th>演进判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>计算芯片</strong></td>
+<td>通用 GPU（NVIDIA/AMD） vs 定制 ASIC/XPU（Broadcom/TPU/Trainium） vs 专用推理芯片</td>
+<td>GPU 生态壁垒无可匹敌；定制 ASIC 针对固定推理负载 TCO 降幅显著</td>
+<td>定制芯片研发周期长、生态迁移难；推理负载随模型架构快速演进</td>
+<td>GPU 保有训练与前沿主导权，定制 ASIC 与高带宽推理芯片加速瓜分推理增量</td>
+</tr>
+<tr>
+<td><strong>高速互联</strong></td>
+<td>800G/1.6T 可插拔光模块 vs <strong>CPO（光电共封装）</strong> / 硅光 / 光电路交换（OCS）</td>
+<td>1.6T 可插拔易维护、2025–2027 放量主力；CPO 极大压降 51.2T/102.4T 交换机功耗</td>
+<td>CPO 封装良率（TSMC COUPE）与运维更换标准仍在爬坡</td>
+<td>2026–2027 1.6T 超级周期，2027–2028+ CPO 在 Scale-up 加速渗透</td>
+</tr>
+<tr>
+<td><strong>存储与封装</strong></td>
+<td>HBM3E/HBM4 + CoWoS-L vs 存算一体/近存计算</td>
+<td>HBM 带宽最高，决定大模型推理速度</td>
+<td>HBM 产能高度垄断且价格飙升</td>
+<td>先进封装与新型高带宽存储创新具备极高稀缺溢价</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_4">四、产业链生态位与巨头挤压评估</h2>
+<ul>
+<li><strong>一级市场严禁碰的红海</strong>：缺乏系统级软件栈的通用 GPU 复制品。</li>
+<li><strong>一级市场核心 Alpha 生态位</strong>：① <strong>光互联核心器件/硅光/CPO 芯片与光交换</strong>；② <strong>面向长上下文/推理负载的架构创新芯片（高内存带宽/近存架构）</strong>；③ <strong>高功率液冷、HVDC 直流供电与 AI 电源管理</strong>；④ <strong>国内受大基金三期与国产算力替代红利驱动的芯片、HBM、封装与算子软件栈</strong>。</li>
+</ul>
+<hr />
+<h2 id="ue">五、商业模式与单位经济（UE）</h2>
+<ul>
+<li>硬科技芯片与器件遵循<strong>“高研发前期投入 → 通过大厂/云厂认证导入 → 高毛利放量（芯片 60%–75%、光模块/散热 30%–45%）”</strong>规律；核心风险在于客户集中度高（高度绑定四大云厂与国内三大厂的 CapEx 周期）及流片周期错配。</li>
+</ul>
+<hr />
+<h2 id="_5">六、中美核心玩家进展差异矩阵</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>玩家</th>
+<th>地域</th>
+<th>产业链生态位</th>
+<th>核心进展与特点</th>
+<th>优势 vs 隐忧</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVIDIA / Broadcom / TSMC / Vertiv</strong></td>
+<td>US/TW</td>
+<td>绝对底座霸主（GPU、定制 XPU/交换芯片、CoWoS、液冷供电）</td>
+<td>赚走当前 AI 周期最高确定性利润，锁定未来两年产能</td>
+<td>生态与制程垄断 vs 面临四大云厂 CapEx 举债可持续性周期波动</td>
+</tr>
+<tr>
+<td><strong>华为昇腾 / 寒武纪 / 海光 / 长鑫</strong></td>
+<td>CN</td>
+<td>国产算力芯片、DCU 与存储替代核心</td>
+<td>受益于大基金三期（3,440 亿）与国内政企/云厂国产替代加速</td>
+<td>政策与本土大市场强兜底 vs 先进制程代工、良率与 CUDA 软件栈生态仍有追赶空间</td>
+</tr>
+<tr>
+<td><strong>中际旭创 / 新易盛 / 天孚通信 / 工业富联</strong></td>
+<td>CN</td>
+<td>全球光模块、光器件与 AI 服务器核心制造</td>
+<td>深度绑定海外 800G/1.6T 与机柜液冷放量红利</td>
+<td>全球交付能力与成本优势极强 vs 需持续防范关税与地缘供应链转移风险</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="delta-anchors">七、既有核心假设与日报比对锚点（Delta Anchors）</h2>
+<ol>
+<li><strong>假设 H1（四大云厂 CapEx 周期）</strong>：只要海外四巨头与国内三大厂年度 CapEx 维持双位数以上增长，算力硬件链维持高景气；一旦连续两个季度出现 CapEx 下修或债市融资遇阻，立即触发全链条估值预警。</li>
+<li><strong>假设 H2（CPO 与光退铜进时间表）</strong>：1.6T 可插拔主导 2026–2027；若 NVIDIA/Broadcom 提前大规模切换至机柜级 CPO 方案，将重塑光模块与硅光初创估值格局。</li>
+<li><strong>假设 H3（国产算力软件栈破局）</strong>：2026.11 BIS 远程算力规则堵死海外租卡路径后，若国内头部开源模型（DeepSeek/Qwen/Kimi 等）宣布在纯国产卡集群上完成下一代旗舰全量预训练并开源优化栈，标志国产算力跨过生态临界点。</li>
+<li><strong>假设 H4（能源审批与核电/燃气交付）</strong>：北美电网并网审批进度直接决定云厂 GPU 实际点亮速度（GPU 到货但无电可用将反向压制后续芯片订单）。</li>
+</ol></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>赛道基准画像：AI 系统软件与推理引擎（`ai_core.ai_infra_runtime`） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../../../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../../../index.html">今日日报</a>
+        <a class="nav-link " href="../../../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../../../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../../../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../../../funding.html">融资台账</a>
+        <a class="nav-link " href="../../../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="ai-ai_coreai_infra_runtime">赛道基准画像：AI 系统软件与推理引擎（<code>ai_core.ai_infra_runtime</code>）</h1>
+<ul>
+<li><strong>所属主赛道</strong>：<code>AI Core</code></li>
+<li><strong>当前成熟度定性</strong>：<span class="badge badge-viable">近期可行</span>（Agent 并发执行与开源模型爆发直接催生 10 亿美元 ARR 级独立推理云及沙箱/瞬态数据库新基建）</li>
+<li><strong>建档日期 / 最近校准日期</strong>：<code>2026-12-11</code>（2026-12-11 经行研门禁回流校准：纳入独立推理云三强最新融资、硅基流动 18C 负毛利反证及安全治理/BYOC 拐点）</li>
+<li><strong>核心依据研报</strong>：Menlo Ventures 2026、OpenRouter State of AI 2026、Air Street State of AI 2025、Fireworks/Baseten/Together 官方融资公告与硅基流动/派欧云港股招股书</li>
+</ul>
+<hr />
+<h2 id="_1">一、时序起源与演进脉络</h2>
+<h3 id="11">1.1 起源与触发条件</h3>
+<ul>
+<li><strong>上游触发</strong>：开源模型用量暴涨 22.5 倍 + Agent 并发/长上下文调用使传统“面向人类单会话、长驻实例”的软件与云基础设施全面过载。</li>
+<li><strong>解决的核心旧问题</strong>：一方面压降单位 Token 推理延迟与 GPU 空转损耗（提升硬件利用率与 Prompt Caching 命中率）；另一方面为机器速度并行运行的 Agent 提供<strong>代码执行沙箱、瞬态分支数据库、专用检索与浏览器运行环境</strong>。</li>
+</ul>
+<h3 id="12-3-2024-2026">1.2 近 3 年代际演进与瓶颈转移（2024 → 2026）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年份</th>
+<th>当年主流范式与里程碑事件</th>
+<th>解决的关键瓶颈</th>
+<th>暴露出的下一代新瓶颈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2024</code></td>
+<td>推理引擎（vLLM/SGLang/TensorRT-LLM）与基础 Serverless GPU 云兴起</td>
+<td>解决开源模型吞吐低与显存碎片浪费问题</td>
+<td>仍面向简单单轮对话，缺少复杂 Agent 状态持久化与安全隔离</td>
+</tr>
+<tr>
+<td><code>2025</code></td>
+<td>Prefill/Decode 分离调度、KV Cache 复用、路由网关（OpenRouter）爆发</td>
+<td>将开源与混合 Token 推理成本压降 80%+，支撑长思维链推理</td>
+<td>Agent 并行起停执行不可信代码时，传统虚拟机太重、传统数据库无法每秒开闭数千分支</td>
+</tr>
+<tr>
+<td><code>2026（当下）</code></td>
+<td><strong>独立推理云破 10 亿美元 ARR（Fireworks、Modal）</strong>；代码沙箱采纳率 <strong>11%→40%</strong>、Agent 检索 <strong>5%→30%</strong>、浏览器基建 <strong>4%→14%</strong>；瞬态数据库（Neon/Lakebase、Supabase）与持久化执行（Temporal）全面普及</td>
+<td>完整承接 2.9 千万亿/月开源 Token 与 80% Agent 流量，支撑 90% AI 原生基础设施支出份额</td>
+<td>面临公有云巨头与模型实验室自建一体化栈的整合压力；多模型智能路由与 Agent FinOps 成本治理仍不成熟</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="13">1.3 跨赛道生态因果位置</h3>
+<ul>
+<li><strong>上游依赖</strong>：<code>compute_chips</code>（GPU/ASIC 异构硬件与高速网络）。</li>
+<li><strong>下游赋能</strong>：直接托管 <code>foundation_models</code>（尤其是开源权重与企业后训练模型），是 <code>agents_workflows</code> 与 <code>enterprise_apps</code> 规模化落地的必经底座。</li>
+</ul>
+<hr />
+<h2 id="_2">二、市场容量与需求驱动</h2>
+<ul>
+<li><strong>规模锚点</strong>：Menlo Ventures 2026 测算美国企业级 AI 部署支出 1,768 亿美元中，<strong>基础设施层高达 995 亿美元（含前沿模型推理、独立推理平台与 Agent 运行基建）</strong>，且 AI 原生供应商在基础设施层的份额一年内从 44% 跃升至 <strong>90%</strong>。</li>
+<li><strong>后训练拉动</strong>：在开展后训练的团队中，<strong>50%</strong> 直接使用 Fireworks、Modal 等基础设施服务商完成 RL 推演（Rollouts）与部署。</li>
+</ul>
+<hr />
+<h2 id="_3">三、技术路线对比与当前核心瓶颈</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>技术方向</th>
+<th>代表厂商</th>
+<th>核心价值</th>
+<th>面临挑战</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>高性能 Serverless 推理与 RL 推演云</strong></td>
+<td>Fireworks / Modal / Baseten / Together / 火山引擎</td>
+<td>极致低延迟、高吞吐托管开源/定制模型，支持按毫秒弹性扩缩</td>
+<td>同质化价格战风险，必须向“后训练/RL 闭环”与企业 SLA 升级</td>
+</tr>
+<tr>
+<td><strong>Agent 执行沙箱与浏览器基建</strong></td>
+<td>E2B / Modal / 专用 MicroVM 沙箱与云端浏览器</td>
+<td>毫秒级冷启动安全隔离环境，供 Coding/GUI Agent 执行代码与操作网页</td>
+<td>安全隔离边界与大规模并发调度成本</td>
+</tr>
+<tr>
+<td><strong>瞬态数据库与持久化编排</strong></td>
+<td>Neon (Lakebase) / Supabase / ClickHouse / Temporal</td>
+<td>支撑 91% AI 应用高频访问、按任务拉起并销毁数据库分支、长周期断点续传</td>
+<td>需与传统云数据仓库（Snowflake/Databricks）争夺企业数据底座位置</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_4">四、产业链生态位与巨头挤压评估</h2>
+<ul>
+<li><strong>核心生态位</strong>：公有云巨头（AWS/Azure/GCP）长于通用算力租赁但开发者体验笨重；独立 Infra 厂商凭借<strong>毫秒级冷启动、跨模型中立路由、对开源与后训练工作流的极致优化</strong>，在 2026 年抢占 90% AI 原生 Infra 份额。</li>
+<li><strong>国产机会</strong>：随着国内异构国产芯片并存（昇腾/寒武纪/海光/英伟达存量混跑），<strong>跨芯片异构算子编译、推理加速与统一调度软件</strong>成为极具壁垒的本土硬需求。</li>
+</ul>
+<hr />
+<h2 id="ue">五、商业模式与单位经济（UE）</h2>
+<ul>
+<li><strong>纯 API 分销证伪与商业模式分化</strong>：在同等智能推理成本年化下降 13 倍（每季度降 47%）的通缩背景下，纯多租户 Serverless Token 代理普遍陷入负毛利或极低毛利陷阱（中国港股 18C 递表企业<strong>硅基流动</strong>毛利率由 2023 年 83.3% 断崖式跌至 2024 年 39.4%，2025 年转负至 <strong>-24.0%</strong>；<strong>派欧云</strong> 2025 年综合毛利率滑落至 <strong>9.4%</strong>）。</li>
+<li><strong>高毛利升维路径</strong>：美国头部独立推理云之所以能支撑 50% 上下毛利率与百亿美元级估值，核心在于跳出纯 API 价格战，转向<strong>专用单租户集群（Dedicated）、客户自有云交付（BYOC/Sovereign）、异步强化学习后训练（RFT）闭环、多云控制面与代码执行沙箱</strong>；同时 <strong>2026 年 10–11 月 Fireworks 连续爆发安全泄露事件（波及 Notion 解约与 Cursor/Uber）</strong> 证明，<strong>零信任安全隔离与技术可验证的零数据留存（ZDR/BYOC）</strong> 已成为企业级推理基础设施的新生死线。</li>
+</ul>
+<hr />
+<h2 id="_5">六、中美核心创业公司进展差异矩阵</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>玩家</th>
+<th>地域</th>
+<th>切入生态位</th>
+<th>2026 关键进展</th>
+<th>优势 vs 隐忧</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Baseten</strong></td>
+<td>US</td>
+<td>企业级多云推理操作系统（Serve/Act/Improve/Control）</td>
+<td>2026.12 完成 <strong>$30 亿 G 轮（$260亿/$300亿分档估值）</strong>，过去 6 个月 ARR 翻 3 倍，NDR <strong>&gt;400%</strong>；收购 Blaxel 补齐 25ms 沙箱并推出 Grid 路由</td>
+<td>多云中立“第二 AI 供应商”壁垒极高、留存惊艳 vs $300 亿估值已透支高增长且切入自有算力面临重资产化</td>
+</tr>
+<tr>
+<td><strong>Fireworks AI</strong></td>
+<td>US</td>
+<td>闭源极致内核（FireAttention/Ultra-loop）+ 异步 RL 专有模型工厂</td>
+<td>2026.07 完成 <strong>$15.05 亿 D 轮（$175 亿估值）</strong>、突破 <strong>$10 亿 ARR</strong>、日均 40 万亿+ Token（&gt;95% 来自客户专有模型）；10–11 月传洽谈 $300–400 亿估值</td>
+<td>底层编译内核与 RFT 训推对齐领先 vs 2026.10–11 双安全事件重创 ZDR 信任且大客户集中度偏高</td>
+</tr>
+<tr>
+<td><strong>Together AI</strong></td>
+<td>US</td>
+<td>开源模型北美首发枢纽 + 主权/重资产 AI 原生云</td>
+<td>2026.07 完成 Aramco 领投 <strong>$8 亿 C 轮（$83 亿估值）</strong>，年化订单超 <strong>$11.5 亿</strong>；发布 FlashAttention-4 / TKCC，并与 IBM、沙特 HUMAIN 签约建吉瓦级集群</td>
+<td>顶尖学术研发与算力联盟背书、估值具备防御折价 vs 算力转售占比偏高、资本开支重且受地缘合规摩擦影响</td>
+</tr>
+<tr>
+<td><strong>Modal Labs / Fal.ai</strong></td>
+<td>US</td>
+<td>无服务器 GPU 沙箱 / 多模态垂直推理云</td>
+<td><strong>Modal</strong>（2026.10 破 $10 亿 ARR，$7.5 亿 D 轮估值 $157.5 亿）；<strong>Fal.ai</strong>（2026.11 $13 亿融资估值 $160 亿）</td>
+<td>精准切中代码沙箱与音视频多模态高壁垒细分 vs 面临公有云与全栈推理平台边界渗透</td>
+</tr>
+<tr>
+<td><strong>Neon / Supabase / Temporal / OpenRouter</strong></td>
+<td>US</td>
+<td>瞬态数据库、长程编排、多模型网关</td>
+<td>OpenRouter 2026.11 底单周破 <strong>250 万亿 Token</strong>（全年 3.13 千万亿）、2026.05 估值 <strong>$13 亿</strong>；91% AI 应用触及数据库重构</td>
+<td>切中 Agent 新基建刚需，网络效应显著 vs 面临云厂商原生功能追赶及路由抽成压缩</td>
+</tr>
+<tr>
+<td><strong>硅基流动 / 无问芯穹 / 潞晨科技 / 派欧云</strong></td>
+<td>CN</td>
+<td>国产异构算力调度、开源推理云与多模态出海</td>
+<td><strong>硅基流动</strong>（2026.06 递表港股 18C，2025 营收 5,533 万、毛利率 -24.0%）；<strong>无问芯穹</strong>（2026.10 23 亿元 C 轮，累计 43 亿）；<strong>潞晨科技</strong>（2026.12 估值 71 亿元，79% 收入出海）；<strong>派欧云</strong>（2026.06 重递港股主板招股书，日均破万亿 Token，综合毛利率 9.4%）</td>
+<td>紧贴国产异构芯片混训混推、边缘算力与出海差异化生态位 vs 国内纯 Token 市场受火山引擎/阿里云强力价格战挤压</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="delta-anchors">七、既有核心假设与日报比对锚点（Delta Anchors）</h2>
+<ol>
+<li><strong>假设 H1（开源与后训练渗透率）</strong>：独立推理云爆发高度依赖开源用量与企业后训练比例（当前 10%）；持续验证 RFT/BYOC 能否帮助 Fireworks、Baseten 在 Token 通缩中守住 50%+ 软件级毛利率。</li>
+<li><strong>假设 H2（Agent 新基建标配化与安全治理生死线）</strong>：代码沙箱（40%）与 Agent 检索（30%）正迅速跨过早期采用期；重点观察 Fireworks 安全事件后零信任 BYOC 交付标准的演进，以及浏览器基建（14%）与 Agent 记忆/状态管理层是否跑出下一个独角兽。</li>
+<li><strong>假设 H3（国产异构编译破壁与差异化突围）</strong>：国内纯 API 路线已被硅基流动 -24% 毛利证伪，决定中国 AI Infra 估值天花板的关键在于无问芯穹式的跨国产芯片异构编译/调度与潞晨式的海外高毛利多模态商业化能否持续兑现。</li>
+</ol></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+</body>
+</html>

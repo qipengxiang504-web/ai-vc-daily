@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>周报主刊与独立专题深研 | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../index.html">今日日报</a>
+        <a class="nav-link " href="../archive/daily.html">往期日报</a>
+        <a class="nav-link active" href="../archive/weekly.html">周报与专题</a>
+        <a class="nav-link " href="../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../funding.html">融资台账</a>
+        <a class="nav-link " href="../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card prose"><h1>🗺️ 周报主刊与独立专题深研库</h1><h2>周报主刊（0 期）</h2><div class="grid-list"><p>首周周报将于周末运行 <code>wf_02</code> 后自动上线。</p></div><h2>独立产业链专题深研（0 篇）</h2><div class="grid-list"><p>暂无已发布的独立专题深研报告。</p></div></section>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>赛道基准画像：数据工程、安全与对齐（`ai_core.data_security_eval`） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../../../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../../../index.html">今日日报</a>
+        <a class="nav-link " href="../../../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../../../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../../../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../../../funding.html">融资台账</a>
+        <a class="nav-link " href="../../../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="ai_coredata_security_eval">赛道基准画像：数据工程、安全与对齐（<code>ai_core.data_security_eval</code>）</h1>
+<ul>
+<li><strong>所属主赛道</strong>：<code>AI Core</code></li>
+<li><strong>当前成熟度定性</strong>：<span class="badge badge-viable">近期可行</span>（低端众包标注已沦为红海，但<strong>专家数据实验室、Agent RL 交互环境、Agent 运行时安全与合规治理</strong>正处爆发兑现期）</li>
+<li><strong>建档日期 / 最近校准日期</strong>：<code>2026-12-11</code></li>
+<li><strong>核心依据研报</strong>：Menlo Ventures 2026、McKinsey Trust in Agentic Era 2026、Patronus AI 2026、Turing Post 2026、加州 SB 53、欧盟 AI 法案、中国网信办 GB 45438-2025 与国家数据局 2026.06 方案</li>
+</ul>
+<hr />
+<h2 id="_1">一、时序起源与演进脉络</h2>
+<h3 id="11">1.1 起源与触发条件</h3>
+<ul>
+<li><strong>上游触发</strong>：① 互联网公开文本逼近“数据墙”，模型进入推理与 Agent 强化学习时代；② Agent 掌握真实企业系统操作权限，风险从“模型说错话（幻觉）”质变为“Agent 做错事（删库/越权转账/泄密）”；③ 中美欧刚性监管法规集中落地。</li>
+<li><strong>解决的核心旧问题</strong>：为下一代模型提供高壁垒专家推理数据与可试错 RL 沙箱，同时为企业规模化部署 Agent 提供<strong>权限隔离、可审计追踪、内容水印溯源与跨法域合规护栏</strong>。</li>
+</ul>
+<h3 id="12-3-2024-2026">1.2 近 3 年代际演进与瓶颈转移（2024 → 2026）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年份</th>
+<th>当年主流范式与里程碑事件</th>
+<th>解决的关键瓶颈</th>
+<th>暴露出的下一代新瓶颈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2024</code></td>
+<td>通用 RLHF 众包标注（Scale AI 等）+ 静态提示词防越狱过滤</td>
+<td>满足早期对话模型对齐与基础安全需求</td>
+<td>众包人员无法标注博士级代码/科研/法务难题；静态护栏防不住多步 Agent 越权</td>
+</tr>
+<tr>
+<td><code>2025</code></td>
+<td>专家数据网络爆发；中国《人工智能生成合成内容标识办法》（GB 45438-2025）9 月施行；欧盟 AI 法案推进</td>
+<td>解决高难度后训练数据短缺与 AIGC 内容可溯源监管</td>
+<td>静态数据集无法训练动态多步工具调用；企业 AI 信任治理成熟度严重落后于部署速度</td>
+</tr>
+<tr>
+<td><code>2026（当下）</code></td>
+<td><strong>训练数据与服务市场达 153 亿美元</strong>（Menlo 2026）；Meta 入股 Scale AI 触发中立性分流，<strong>Surge AI 营收破 10 亿美元、Mercor/Handshake 数十亿流水</strong>；<strong>RL 交互环境（Fleet/Patronus 等）爆发</strong>；<strong>NVIDIA 收购 Gretel</strong> 整合合成数据；中国国家数据局 6 月推高质量行业数据集；加州 SB 53 落地</td>
+<td>形成“专家数据 + 动态 RL 沙箱 + 合成数据 + 版权清权”完整供给栈；安全升级为 Agent 运行时护栏</td>
+<td>仅约 1/3 企业具备成熟 Agent 治理体系（McKinsey 2026）；专家数据质量防作弊与多智能体联合失控防护仍是空白</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="13">1.3 跨赛道生态因果位置</h3>
+<ul>
+<li><strong>上游依赖</strong>：全球高学历/行业专家人才库、企业非结构化数据底座（Snowflake/Databricks）、法规标准（NIST AI RMF / ISO 42001 / GB 45438）。</li>
+<li><strong>下游赋能</strong>：直接决定 <code>foundation_models</code> 与 <code>agents_workflows</code> 的能力天花板，并为大企业大规模采购 <code>enterprise_apps</code> 及 <code>ai4s</code>/<code>ai4ss</code> 扫清合规与安全障碍。</li>
+</ul>
+<hr />
+<h2 id="_2">二、市场容量与需求驱动</h2>
+<ul>
+<li><strong>训练数据与服务</strong>：2026 年美国市场规模已达 <strong>153 亿美元</strong>，其中开展后训练的团队中有 <strong>41%</strong> 采购外部专家数据与评测平台（Menlo Ventures 2026）。</li>
+<li><strong>合规与安全刚性驱动</strong>：欧盟 AI 法案最高罚款达全球营收 7%/3,500 万欧元、加州 SB 53 强制前沿模型安全框架与吹哨人机制、中国 GB 45438-2025 强制显隐式双标识，加上麦肯锡披露仅 1/3 企业具备高成熟度 Agent 治理，创造持续数年的合规刚需。</li>
+</ul>
+<hr />
+<h2 id="_3">三、技术路线对比与当前核心瓶颈</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>细分方向</th>
+<th>代表玩家</th>
+<th>核心壁垒</th>
+<th>当前痛点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>高门槛专家数据实验室</strong></td>
+<td>Surge AI / Mercor / Handshake AI / micro1</td>
+<td>博士、资深工程师、医生/律师等稀缺专家筛选与质量防作弊体系</td>
+<td>高度依赖头部少数前沿实验室大客户，需向通用企业后训练分散客户群</td>
+</tr>
+<tr>
+<td><strong>RL 交互环境与自动评测沙箱</strong></td>
+<td>Fleet / Patronus AI / Prime Intellect / Mechanize</td>
+<td>构建高度逼真的软件/金融/科研仿真环境与自动化 Reward 验证器</td>
+<td>跨行业仿真环境搭建复杂度高，标准化接口尚未统一</td>
+</tr>
+<tr>
+<td><strong>合成数据与版权清权交易</strong></td>
+<td>NVIDIA (Gretel) / Troveo</td>
+<td>隐私安全生成与合法版权溯源</td>
+<td>合成数据易引发模型坍塌（Model Collapse），需高质量真实种子校准</td>
+</tr>
+<tr>
+<td><strong>Agent 运行时安全与 AI 治理</strong></td>
+<td>Credo AI / 专注 Agent 权限审计与水印防伪初创</td>
+<td>嵌入 AWS/Snowflake/Databricks/GitHub 实时监控权限与合规证据</td>
+<td>如何在“严防越权”与“不拖慢 Agent 执行效率”之间取得平衡</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_4">四、产业链生态位与巨头挤压评估</h2>
+<ul>
+<li><strong>中立性红利</strong>：Meta 重金入股 Scale AI 后，OpenAI、Anthropic、Google 等竞争实验室对<strong>独立第三方中立数据与评测平台</strong>的偏好反而大幅增强（直接利好 Surge AI、Mercor、Fleet 等）。</li>
+<li><strong>并购整合趋势</strong>：合成数据工具层正被芯片/云巨头收编（如 NVIDIA 收购 Gretel）；独立创业公司更具长期壁垒的位置在于<strong>“稀缺专家网络 + 动态 RL 评测沙箱 + 跨云/跨模型独立治理与权限防火墙”</strong>。</li>
+</ul>
+<hr />
+<h2 id="ue">五、商业模式与单位经济（UE）</h2>
+<ul>
+<li>专家数据以按任务/专家工时抽成或年度大额合约计费（高客单价、现金流强劲，Surge AI 实现零外部融资破 10 亿美元营收）；</li>
+<li>RL 沙箱与安全治理平台则走高毛利企业级 SaaS + 按评测/调用量订阅模式。</li>
+</ul>
+<hr />
+<h2 id="_5">六、中美核心玩家进展差异矩阵</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>玩家</th>
+<th>地域</th>
+<th>切入生态位</th>
+<th>2026 核心进展</th>
+<th>核心壁垒 vs 隐忧</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Surge AI / Mercor / Handshake AI</strong></td>
+<td>US</td>
+<td>专家级 RLHF 与推理数据</td>
+<td>Surge 营收破 10 亿；Mercor/Handshake 跑出数十亿美元流水</td>
+<td>绑定前沿模型最高毛利环节 vs 客户集中于顶级实验室</td>
+</tr>
+<tr>
+<td><strong>Fleet / Patronus AI / Credo AI</strong></td>
+<td>US</td>
+<td>RL 沙箱、自动评测与企业 AI 治理</td>
+<td>深度嵌入企业 Agent 开发与合规审计管线</td>
+<td>高毛利软件形态、顺应 SB 53/EU AI Act 强监管 vs 需防范云厂商原生治理功能竞争</td>
+</tr>
+<tr>
+<td><strong>国内高质量行业数据集服务商 &amp; 水印安全厂商</strong></td>
+<td>CN</td>
+<td>工业/科研/具身数据集、GB 45438 合规水印</td>
+<td>受益于国家数据局 2026.06 实施方案与地方“数据券”补贴及 2025.09 标识办法强制执行</td>
+<td>政策与政企大单确定性强 vs 商业项目易偏定制化、回款周期偏长</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="delta-anchors">七、既有核心假设与日报比对锚点（Delta Anchors）</h2>
+<ol>
+<li><strong>假设 H1（数据预算结构迁移）</strong>：随着预训练见顶，预算正从“静态标注”向“动态 RL 交互环境”加速倾斜；重点追踪 RL 环境赛道是否跑出估值超 50 亿美元的新巨头。</li>
+<li><strong>假设 H2（Agent 安全事故催化）</strong>：一旦发生标志性的大型企业 Agent 越权泄密或资金损失事故，将瞬间引爆 Agent 运行时防火墙与权限治理赛道采购潮。</li>
+<li><strong>假设 H3（中国数据要素变现）</strong>：持续跟踪国家数据局高质量行业数据集能否跑通“市场化定价与跨主体交易”，而不仅停留在政府补贴项目。</li>
+</ol></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+</body>
+</html>

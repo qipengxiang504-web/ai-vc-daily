@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>一级市场投融资台账 | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="index.html">今日日报</a>
+        <a class="nav-link " href="archive/daily.html">往期日报</a>
+        <a class="nav-link " href="archive/weekly.html">周报与专题</a>
+        <a class="nav-link " href="radar/index.html">全局认知与演进</a>
+        <a class="nav-link active" href="funding.html">融资台账</a>
+        <a class="nav-link " href="visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="card prose">
+      <h1>💰 一级市场已核验投融资主台账（共 26 笔）</h1>
+      <div class="filter-bar">
+        <input class="filter-input" id="fundSearch" type="search" placeholder="搜索项目名、机构、赛道或标签..." />
+        <select class="filter-select" id="fundDomain">
+          <option value="">全部主赛道</option>
+          <option value="ai_core.">AI Core</option>
+          <option value="ai4s.">AI4S (自然科学)</option>
+          <option value="ai4ss.">AI4SS (社会科学)</option>
+        </select>
+        <select class="filter-select" id="fundMaturity">
+          <option value="">全部成熟度</option>
+          <option value="NEAR_TERM_VIABLE">近期可行</option>
+          <option value="FUTURE_HOTSPOT">未来热点</option>
+          <option value="RED_OCEAN">红海</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table" id="fundingTable">
+          <thead>
+            <tr><th>公告日</th><th>项目</th><th>赛道与阶段</th><th>轮次与金额</th><th>领投机构</th><th>差异化生态位</th><th>来源</th></tr>
+          </thead>
+          <tbody><tr data-track="ai_core.compute_chips" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-16</td><td><strong>致真存储</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.compute_chips</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series A / 数亿元人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值; 8英寸产线已通线</span></td><td>鲁信创投</td><td>王戈飞团队深耕磁存储十年，8英寸MRAM产线已通线并冲刺12英寸先进工艺</td><td><a href="https://www.chinastarmarket.cn/detail/2564187" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.compute_chips" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-16</td><td><strong>悉智科技</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.compute_chips</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series A+ / 近1.5亿元人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值</span></td><td>智微基金</td><td>掌握MHz级高频设计与车规级塑封工艺，已实现SiC/GaN功率模块大规模量产</td><td><a href="https://www.chinastarmarket.cn/detail/2564201" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.compute_chips" data-maturity="FUTURE_HOTSPOT"><td>2026-12-16</td><td><strong>埃复嘉科技</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.compute_chips</code><br/><span class="badge badge-future">未来热点</span></td><td><strong>Seed / 近千万元人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">2026-10新设</span></td><td>复旦科创</td><td>复旦科创领投的AI精密光学早期团队，切入高速光互连与精密光学器件产业化</td><td><a href="https://www.chinastarmarket.cn/detail/2564198" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.edge_embodied" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-16</td><td><strong>玮航科技</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.edge_embodied</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series B / 超亿元人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值</span></td><td>盛世投资</td><td>清华车辆与运载学院团队打造大推力涵道风扇高空系留灭火无人机系统</td><td><a href="https://www.chinaventure.com.cn/news/110-20261216-394493.html" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai4s.bio_pharma" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-16</td><td><strong>士泽生物</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai4s.bio_pharma</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series D / 逾3亿元人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">继年初5亿C轮后再获大额融资</span></td><td>上海国投先导; 深创投</td><td>异体通用现货型iPSC神经细胞药龙头，XS411完成II期入组并获FDA FTD与RMAT</td><td><a href="https://www.chinastarmarket.cn/detail/2564192" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.data_security_eval" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-16</td><td><strong>Goodfire</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.data_security_eval</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series C / $200M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">投后估值21亿美元</span></td><td>NEA</td><td>专注大模型机理可解释性与安全对齐审计，系OpenAI官方聘用的安全审计机构之一</td><td><a href="https://finance.sina.com.cn/stock/zqgd/2026-12-16/doc-inkehyst9230252.shtml" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.data_security_eval" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-15</td><td><strong>Aurascape</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.data_security_eval</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series B / $55M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">累计融资超1亿美元</span></td><td>Seligman Ventures; Mayfield</td><td>推出Zero Bypass企业级AI安全平台专门治理Agent交互与企业影子AI风险</td><td><a href="https://www.prnewswire.com/news-releases/aurascape-unveils-industrys-first-zero-bypass-ai-security-platform-and-raises-55-million-series-b-co-led-by-seligman-ventures-and-mayfield-302967461.html" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.enterprise_apps" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-15</td><td><strong>Freebuff</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.enterprise_apps</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series A / $13.3M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">累计融资1500万美元</span></td><td>Standard Capital</td><td>以广告变现替代订阅费向开发者和用户提供免费AI编程与应用工具矩阵</td><td><a href="https://freebuff.com/blog/we-raised-15m-to-keep-ai-free" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.multimodal_world" data-maturity="FUTURE_HOTSPOT"><td>2026-12-15</td><td><strong>子午线光年</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.multimodal_world</code><br/><span class="badge badge-future">未来热点</span></td><td><strong>Seed / 亿元级人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值</span></td><td>高瓴创投</td><td>智源研究院前具身负责人王鹏伟创立，押注无真机轨迹的互联网视频表征世界模型(Orca系列)</td><td><a href="https://m.36kr.com/p/4114184866842368" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.agents_workflows" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-15</td><td><strong>星曜同谐</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.agents_workflows</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Angel+ / 数亿元人民币(两轮合计)</strong><br/><span style="font-size:12px;color:var(--ink-muted)">天使轮+天使+轮合计</span></td><td>蚂蚁集团; 蓝驰创投</td><td>获大厂CVC、顶级VC与多地国资联合押注的人本交互基座模型创业公司</td><td><a href="https://m.sohu.com/a/1115290843_532789?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.compute_chips" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-15</td><td><strong>翼华科技</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.compute_chips</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Growth / 累计超10亿元人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">累计融资金额口径</span></td><td>小米产投; 招银国际; 中金汇融</td><td>聚焦AI集群高速网络互联与算力加速芯片，获多家一线产业资本与国资联合重注</td><td><a href="https://www.163.com/dy/article/LE4O4TMS0512B07B.html" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai4s.bio_pharma" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-15</td><td><strong>复创智源</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai4s.bio_pharma</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Seed / 未披露</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值</span></td><td>复旦科创; 浦东创投集团</td><td>复旦科创与浦东国资领投，以生物智药大模型重构下一代免疫抗体研发流程</td><td><a href="https://news.pedaily.cn/202612/573287.shtml" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.edge_embodied" data-maturity="FUTURE_HOTSPOT"><td>2026-12-13</td><td><strong>维泛智能</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.edge_embodied</code><br/><span class="badge badge-future">未来热点</span></td><td><strong>Angel / 数亿元人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值; 芯片预计2027年流片</span></td><td>燕创集团; 乐聚系投资人; 中关村科学城</td><td>北京大学类脑芯片实验室孵化，以RISC-V架构BiGPU融合支持SNN/CNN/Transformer的具身智能芯片</td><td><a href="https://www.chinastarmarket.cn/detail/2554355" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.compute_chips" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-11</td><td><strong>长缨超存</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.compute_chips</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Angel / 近亿元人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值</span></td><td>未披露顶级机构</td><td>复旦大学周鹏/刘春森团队孵化，以二维半导体非易失纳秒存储突围AI存储墙与制程瓶颈</td><td><a href="https://eu.36kr.com/zh/newsflashes/4107162570098181" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.ai_infra_runtime" data-maturity="FUTURE_HOTSPOT"><td>2026-12-11</td><td><strong>上海国创驭算 (驭算智能)</strong><br/><span style="font-size:12px;color:var(--ink-muted)">CN</span></td><td><code>ai_core.ai_infra_runtime</code><br/><span class="badge badge-future">未来热点</span></td><td><strong>Pre-A / 数千万元人民币</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值</span></td><td>多方VC与产业/政府资本</td><td>长三角国创中心立项、鹏城实验室指导，专攻世界模型运行优化与异构算力调度基础设施</td><td><a href="https://news.pedaily.cn/202612/573131.shtml" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai4s.autonomous_lab" data-maturity="FUTURE_HOTSPOT"><td>2026-12-11</td><td><strong>Delightful AI</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai4s.autonomous_lab</code><br/><span class="badge badge-future">未来热点</span></td><td><strong>Seed / $12.5M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">走出隐身</span></td><td>Nava Ventures</td><td>将未发表临床记录与失败实验转化为RL仿真科研环境以训练自主AI科学家</td><td><a href="https://www.webwire.com/ViewPressRel.asp?aId=365421" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.data_security_eval" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-10</td><td><strong>Runlayer</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.data_security_eval</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series B / $90M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">累计融资1.32亿美元</span></td><td>ICONIQ</td><td>获微软CEO与AI负责人个人背书的企业级Agent运行时安全控制层</td><td><a href="https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.agents_workflows" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-10</td><td><strong>Conduct</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.agents_workflows</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Growth / $100M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">投后估值13.5亿美元</span></td><td>ICONIQ</td><td>切入常规AI编程工具遗漏的大型企业遗留系统演进与治理环节</td><td><a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.enterprise_apps" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-10</td><td><strong>Rogo</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.enterprise_apps</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series E / $400M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">投后估值37.5亿美元; ARR破1亿美元</span></td><td>Bessemer Venture Partners; General Catalyst</td><td>切入顶级投行与机构投资研究工作流且ARR突破1亿美元的金融垂直AI龙头</td><td><a href="https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai4s.bio_pharma" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-10</td><td><strong>Tacit Labs</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai4s.bio_pharma</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series A / $48M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值</span></td><td>Andreessen Horowitz (a16z); Sequoia Capital</td><td>打造LifeSciBench评测基准并探索全自主AI Agent并行推进新药研发流</td><td><a href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.edge_embodied" data-maturity="FUTURE_HOTSPOT"><td>2026-12-10</td><td><strong>Slip Robotics</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.edge_embodied</code><br/><span class="badge badge-future">未来热点</span></td><td><strong>Series C / $60M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">累计融资1.05亿美元</span></td><td>Event Horizon Capital</td><td>聚焦工厂重载拖车自主装卸且已在日产与约翰迪尔落地复购的专用物理AI机器人</td><td><a href="https://www.businesswire.com/news/home/20261210272003/en/Slip-Robotics-Raises-%2460-Million-to-Make-Moving-the-Heaviest-Loads-Simple" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.ai_infra_runtime" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-09</td><td><strong>Exa</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.ai_infra_runtime</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series D / $500M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">投后估值70亿美元(7个月涨3倍); ARR破1亿美元</span></td><td>Menlo Ventures</td><td>面向AI Agent而非人类浏览器的专属语义检索与数据索引基础设施</td><td><a href="https://exa.ai/blog/announcing-series-d" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.agents_workflows" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-03</td><td><strong>Cognition</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.agents_workflows</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Growth / $3B+</strong><br/><span style="font-size:12px;color:var(--ink-muted)">投后估值780亿美元; ARR破14亿美元</span></td><td>Founders Fund; General Catalyst; Lightspeed; Khosla Ventures; Avenir</td><td>3个月估值从480亿跃升至780亿美元且ARR突破14亿美元的独立编程Agent标杆</td><td><a href="https://cognition.com/blog/cognition-at-78b" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai_core.ai_infra_runtime" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-03</td><td><strong>Baseten</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai_core.ai_infra_runtime</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series G / $3B</strong><br/><span style="font-size:12px;color:var(--ink-muted)">分期交割; 估值260-300亿美元</span></td><td>Sands Capital; Altimeter Capital</td><td>继Fireworks/Modal后又一超级估值独立AI推理基础设施平台</td><td><a href="https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai4ss.info_network_culture" data-maturity="NEAR_TERM_VIABLE"><td>2026-12-03</td><td><strong>Pangram</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai4ss.info_network_culture</code><br/><span class="badge badge-viable">近期可行</span></td><td><strong>Series A / $50M</strong><br/><span style="font-size:12px;color:var(--ink-muted)">未披露估值</span></td><td>Andreessen Horowitz (a16z)</td><td>主打极低误报率的文本/图像/视频多模态AI生成内容检测基础设施</td><td><a href="https://www.businesswire.com/news/home/20261203980692/en/Pangram-Raises-%2450-Million-Series-A-Led-by-Andreessen-Horowitz" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr><tr data-track="ai4s.autonomous_lab" data-maturity="FUTURE_HOTSPOT"><td>2026-12-02</td><td><strong>Discovery Loop</strong><br/><span style="font-size:12px;color:var(--ink-muted)">US</span></td><td><code>ai4s.autonomous_lab</code><br/><span class="badge badge-future">未来热点</span></td><td><strong>Seed / $1.2B</strong><br/><span style="font-size:12px;color:var(--ink-muted)">成立4个月创AI4S种子轮纪录</span></td><td>Radical Ventures; Khosla Ventures</td><td>Jeff Dean联手前Google核心架构师打造的硬科学与工程自动化发现闭环平台</td><td><a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" target="_blank" rel="noopener noreferrer">一手源 ↗</a></td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <script>
+      (function () {
+        var q = document.getElementById("fundSearch");
+        var d = document.getElementById("fundDomain");
+        var m = document.getElementById("fundMaturity");
+        var rows = Array.from(document.querySelectorAll("#fundingTable tbody tr"));
+        function apply() {
+          var kw = (q.value || "").toLowerCase();
+          var dv = d.value;
+          var mv = m.value;
+          rows.forEach(function (tr) {
+            var okKw = !kw || tr.textContent.toLowerCase().indexOf(kw) !== -1;
+            var okD = !dv || (tr.dataset.track || "").startsWith(dv);
+            var okM = !mv || tr.dataset.maturity === mv;
+            tr.style.display = (okKw && okD && okM) ? "" : "none";
+          });
+        }
+        q.addEventListener("input", apply);
+        d.addEventListener("change", apply);
+        m.addEventListener("change", apply);
+      })();
+    </script>
+    
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+</body>
+</html>

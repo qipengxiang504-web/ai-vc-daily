@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AI 一级市场创投日报 | 2026-12-17（第 006 期） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../index.html">今日日报</a>
+        <a class="nav-link active" href="../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../archive/weekly.html">周报与专题</a>
+        <a class="nav-link " href="../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../funding.html">融资台账</a>
+        <a class="nav-link " href="../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><div class="doc-banner"><span class="doc-tag">📰 每日创投日报 · 2026-12-17</span><a href="../archive/daily.html">查看全部往期日报 →</a></div><h1 id="ai-2026-12-17-006">AI 一级市场创投日报 | 2026-12-17（第 006 期）</h1>
+<blockquote>
+<p><strong>覆盖范围</strong>：以<strong>中国本土 AI 一级市场创投</strong>为核心（本日国内占比 <strong>70.0%</strong>），覆盖国内一级创投 · 国内 A 股/港股/科创板二级龙头 · 国内硬科技与大厂 · 政策，辅以海外前沿技术与估值锚点对标<br />
+<strong>重点信源巡检</strong>：已运行 <code>fetch_domestic_media.py</code>（v2 增强版）9.3 秒直采 <code>243</code> 篇 48h 窗内国内新文（附 <strong>500 字正文摘要 <code>103</code> 篇</strong>）+ 联网补扫 5 家非直采白名单公众号（IT桔子/FOFWEEKLY/机器之心/半导体行业观察/DeepTech）+ 海外对标交叉验证<br />
+<strong>今日主基调（一句话认知判断）</strong>：<strong>火山引擎 Force 大会以字节大模型 ARR 破 500 亿元、豆包日均 Tokens 400 万亿与豆包工作/飞书 ARR 破 65 亿</strong>首次坐实中国企业级 AI 的百亿级商业兑现，同时<strong>长鑫香港 26.44 亿港元战略入股中兴通讯发力算力、晶合集成布局 3D 异构、致真存储/悉智/士泽生物等 5 笔国内硬科技融资单日落地，以及国内具身智能转向“模型 API 拆分出售”与宇树 35 亿闲置募资现金管理</strong>，与海外 <strong>OpenAI 1.25 万亿私募遇冷 vs Anthropic 上市吸金并推物理 AI 标准 MHS</strong> 形成鲜明对照，标志中美 AI 创投同步迈入“现金流兑现 + 硬科技产线落地 + 退出流动性定价”深水区。<br />
+<strong>核验状态</strong>：前置扫描 <code>243</code> 篇窗内新文（103 篇附 500 字正文摘要）→ 初筛 <code>12</code> 条重点线索 → Gate 1 核验通过 <code>10</code> 条（<code>T2交叉</code>: 9 / <code>T2独家</code>: 1；观察池 <code>2</code> 条）→ Gate 2 总控聚类精选 <code>6</code> 大高认知增量主题入报（<strong>国内占比 70.0%</strong>）。<br />
+<strong>引文说明</strong>：采用 GB/T 7714-2015 顺序编码制上角标，点击任意角标或文末文献均可直达原始网站。</p>
+</blockquote>
+<hr />
+<h2 id="top-3">一、今日总控核心判断（Top 3 变化与方向）</h2>
+<ol>
+<li><strong><code>[国内大厂商业化 &amp; AI Core / 近期可行 · 字节大模型 ARR 破 500 亿坐实中国企业级 AI 真付费]</code></strong> <strong>火山引擎 Force 原动力大会</strong>披露豆包大模型日均 Tokens 超 <strong>400 万亿（同比 +6 倍）</strong>、字节大模型业务 <strong>ARR 突破 500 亿元</strong>、豆包工作与飞书企业客户 <strong>ARR 破 65 亿元</strong>，并发布 <strong>Seed-World 1.0</strong> 世界模型与无 HBM 视频推理方案（淘汰 30 美元旧芯片互联）<sup><a href="https://zhidx.com/p/620970.html" target="_blank" rel="noopener noreferrer" title="智东西">[1]</a>,<a href="https://www.chinastarmarket.cn/detail/2564098" target="_blank" rel="noopener noreferrer" title="科创板日报">[2]</a></sup>；同期<strong>百度</strong>确认原独立文心智能体平台 12 月 31 日停服并入数字人平台<sup><a href="https://36kr.com/newsflashes/4114574908098306" target="_blank" rel="noopener noreferrer" title="36氪">[3]</a></sup>——<strong>方向</strong>：中国企业级 AI 已跨过“概念验证”进入百亿级刚性采购期，但浅层通用 Agent 平台正加速出清，国内一级市场应避开大厂办公/通用入口，重仓<strong>细分行业深度交付 Agent 与无 HBM/低成本推理优化栈</strong>。</li>
+<li><strong><code>[国内二级 &amp; 硬科技创投 / 近期可行 · 国产算力芯片“产融联动 + 2,000 亿 ETF 活水 + 社保耐心资本”全面共振]</code></strong> <strong>长鑫存储（香港）</strong>拟斥资 <strong>26.44 亿港元</strong>认购<strong>中兴通讯</strong> H 股全额投向算力研发，<strong>晶合集成</strong>布局 2.5D/3D 异构集成，<strong>南亚新材</strong>投 <strong>8.2 亿</strong>扩产 AI 覆铜板，国内半导体 ETF 总规模突破 <strong>2,000 亿元</strong><sup><a href="https://m.sohu.com/a/1115950838_115479?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334" target="_blank" rel="noopener noreferrer" title="中兴/晶合公告报道">[4]</a>,<a href="https://fund.eastmoney.com/a/202612173957254143.html" target="_blank" rel="noopener noreferrer" title="东方财富">[5]</a></sup>；一级市场单日集中落地<strong>致真存储（数亿 A 轮）</strong>、<strong>悉智科技（近 1.5 亿 A+ 轮）</strong>、<strong>士泽生物（逾 3 亿 D 轮）</strong>、<strong>玮航科技（超亿 B 轮）</strong>与<strong>埃复嘉科技（近千万种子轮）</strong><sup><a href="https://www.chinastarmarket.cn/detail/2564187" target="_blank" rel="noopener noreferrer" title="科创板日报">[6]</a>,<a href="https://www.chinastarmarket.cn/detail/2564192" target="_blank" rel="noopener noreferrer" title="科创板日报">[7]</a></sup>——<strong>方向</strong>：新版社保基金投资办法与上交所科创板“1+6”改革同步落地，正为国内具备 8 英寸/车规/临床 II 期实绩的硬科技项目打开长期定价与退出空间。</li>
+<li><strong><code>[国内具身模型 API 化 × 海外 OpenAI 1.25 万亿私募遇冷 &amp; Anthropic/Arm 物理标准 MHS]</code></strong> 国内具身智能出现“<strong>模型能力拆分出售（RoboAPI 调用破 330 万次）</strong>”新商业模式，<strong>宇树科技（688836.SH）</strong>拟用最高 35 亿闲置募资现金管理、<strong>曦华科技</strong>通过港交所聆讯<sup><a href="https://www.chinaventure.com.cn/news/114-20261216-394487.html" target="_blank" rel="noopener noreferrer" title="投中网">[8]</a>,<a href="https://www.chinastarmarket.cn/detail/2563348" target="_blank" rel="noopener noreferrer" title="科创板日报">[9]</a></sup>；海外侧，<strong>OpenAI</strong> 新一轮融资估值由 1.4 万亿下调至 <strong>1.25 万亿美元</strong>遇冷（遭刚上市的 <strong>Anthropic</strong> 二级流动性分流），但自研芯片 Jalapeño 预览每瓦性能达 Rubin <strong>17 倍</strong>；Anthropic 联手 <strong>Arm</strong> 推出物理 AI 接口标准 <strong>MHS</strong>，<strong>PI</strong> 基于<strong>阿里 Qwen3-8B</strong> 发布长程模型 <strong>$\pi1$</strong><sup><a href="https://www.cls.cn/detail/2564411" target="_blank" rel="noopener noreferrer" title="财联社">[10]</a>,<a href="https://zhidx.com/p/620801.html" target="_blank" rel="noopener noreferrer" title="芯东西">[11]</a>,<a href="https://www.cls.cn/detail/2564302" target="_blank" rel="noopener noreferrer" title="财联社">[12]</a></sup>——<strong>方向</strong>：超级基座私募高估值泡沫开始受二级流动性反噬，但<strong>国产开源底座（Qwen）反向赋能全球具身 + 具身软件 API 化</strong>正在打开轻资产高毛利新生态位。</li>
+</ol>
+<hr />
+<h2 id="_1">二、国内一级市场创投视角与分赛道深度解构（国内优先，海外对标）</h2>
+<h3 id="21-vc-lens">2.1 国内一级市场创投风向观察（VC Lens · 资金 / 机构 / 估值 / 退出）</h3>
+<blockquote>
+<p>基于 12 月 16 日晚至 17 日早间科创板日报、投中网、财联社、投资界等 243 篇窗内新文与 103 篇正文摘要提炼：</p>
+</blockquote>
+<ul>
+<li><strong>【资金面与耐心资本制度利好】</strong>：<strong>《全国社会保障基金境内投资管理办法》</strong>正式发布（2027 年 1 月 1 日起施行），扩大托管人范围至银行及其他金融机构（实缴资本 ≥80 亿元），叠加上交所党委会议明确<strong>深化科创板“1+6”改革、落实再融资与并购重组举措</strong>，以及国内半导体主题 ETF 总规模突破 <strong>2,000 亿元</strong>并频频举牌核心设备材料标的，国内硬科技一级市场的“长钱供给 + 科创板/并购退出”双循环正在实质修复<sup><a href="https://www.cls.cn/detail/2564352" target="_blank" rel="noopener noreferrer" title="财联社">[13]</a>,<a href="https://fund.eastmoney.com/a/202612173957254143.html" target="_blank" rel="noopener noreferrer" title="东方财富">[5]</a></sup>。</li>
+<li><strong>【单日 5 笔国内硬科技交割的机构偏好】</strong>：今日集中披露的 5 笔国内项目（致真存储、悉智科技、玮航科技、士泽生物、埃复嘉科技）清晰呈现两条出手主线：① <strong>成长期重仓“已通线/已量产/已进临床 II 期”的确定性标的</strong>——<strong>鲁信创投/青岛城投/山东财金</strong>重注 8 英寸 MRAM 已通线的致真存储，<strong>上海国投先导 + 深创投（携手社保湾区科创基金）</strong>联合领投已获 FDA FTD/RMAT 的士泽生物逾 3 亿元 D 轮；② <strong>早期继续围绕顶尖高校院所（复旦/清华）卡位底层器件</strong>——复旦科创领投成立仅 2 个月的 AI 精密光学初创<strong>埃复嘉科技</strong>，清华系高空灭火 eVTOL <strong>玮航科技</strong>获盛世投资/清控银杏超亿元 B 轮<sup><a href="https://www.chinastarmarket.cn/detail/2564187" target="_blank" rel="noopener noreferrer" title="科创板日报">[6]</a>,<a href="https://www.chinastarmarket.cn/detail/2564192" target="_blank" rel="noopener noreferrer" title="科创板日报">[7]</a>,<a href="https://www.chinaventure.com.cn/news/110-20261216-394493.html" target="_blank" rel="noopener noreferrer" title="投中网">[14]</a></sup>。</li>
+<li><strong>【退出与 IPO 流动性分化】</strong>：国内端，<strong>曦华科技</strong>历经两次递表后正式通过港交所主板聆讯（冲刺国产端侧 AI 芯片赴港第一股），为国内芯片项目提供港股退出新样本；而 A 股“人形机器人第一股”<strong>宇树科技（688836.SH）</strong>公告拟用最高 <strong>35 亿元</strong>闲置募集资金（占募资净额 59%）购买保本理财，引发市场对硬科技上市后资金使用效率与研发转化节奏的高度关注<sup><a href="https://www.chinastarmarket.cn/detail/2563318" target="_blank" rel="noopener noreferrer" title="科创板日报">[15]</a>,<a href="https://www.chinastarmarket.cn/detail/2563348" target="_blank" rel="noopener noreferrer" title="科创板日报">[9]</a></sup>。</li>
+</ul>
+<hr />
+<h3 id="22-ai-core">2.2 AI Core（国内大厂商业化、国产算力与芯片、具身商业模式裂变 · 国内为主）</h3>
+<h4 id="1-ai-arr-500-tokens-400-seed-world-10">[1] 火山引擎亮出中国企业级 AI 最大家底：字节大模型 ARR 破 500 亿元、豆包日均 Tokens 400 万亿、发布 Seed-World 1.0</h4>
+<ul>
+<li><strong>标签</strong>：<code>ai_core.enterprise_apps</code> &amp; <code>ai_core.multimodal_world</code> ｜ <code>阶段：近期可行</code> ｜ <code>阶段指向：加速成熟</code> ｜ <code>维度：国内大厂商业化</code> ｜ <code>地域：CN</code> ｜ <code>真实发生日：2026-12-16</code></li>
+<li><strong>一手事实与数据</strong>：12 月 16 日上海火山引擎 Force 原动力大会披露多项核心经营硬数字：① 截至 12 月，豆包大模型日均 Token 调用量突破 <strong>400 万亿（同比 +6 倍）</strong>，年耗超万亿 Token 企业客户从 2025 年的 100 家跃升至 <strong>500+ 家</strong>；② 截至 11 月底，字节大模型业务 <strong>ARR 突破 500 亿元</strong>，上半年火山引擎以 <strong>45.1%</strong> 营收份额位居中国 MaaS 市场第一；③ <strong>豆包工作</strong>上线 4 个月 DAU 破 <strong>1,200 万</strong>，与飞书企业客户 <strong>ARR 合计超 65 亿元</strong>，「AI 同事」已入职 2,000+ 家企业；④ 正式发布实时交互世界模型 <strong>Seed-World 1.0 Preview</strong>、<strong>Seedance 2.6</strong> 及全托管 <strong>Managed Agents</strong>，并透露视频生成仅占总推理 Token 的 <strong>1.4%</strong> 且<strong>无需 HBM</strong>，直接复用 5 年前淘汰的 <strong>30 美元</strong>搜索推荐芯片互联完成推理<sup><a href="https://zhidx.com/p/620970.html" target="_blank" rel="noopener noreferrer" title="智东西">[1]</a>,<a href="https://www.chinastarmarket.cn/detail/2564098" target="_blank" rel="noopener noreferrer" title="科创板日报">[2]</a>,<a href="https://www.geekpark.net/news/375499" target="_blank" rel="noopener noreferrer" title="极客公园">[16]</a></sup>。同日，<strong>百度</strong>确认原独立“文心智能体平台”将于 12 月 31 日停服并入数字人平台“百度一镜”<sup><a href="https://36kr.com/newsflashes/4114574908098306" target="_blank" rel="noopener noreferrer" title="36氪">[3]</a></sup>。</li>
+<li><strong>对比已有认知的变化（Delta）</strong>：彻底改写 <code>enterprise_apps.md</code> 中“国内 B 端只买单次集成、缺规模化 ARR”的旧认知！字节用 <strong>500 亿大模型 ARR + 65 亿办公套件 ARR</strong> 证明国内企业级 AI 已经进入真实预算替代期；更隐蔽的工程级 Delta 在于<strong>“无 HBM + 30 美元旧芯片跑视频生成”</strong>，说明国内大厂正通过极致异构算力编排绕开高端 GPU/HBM 瓶颈。</li>
+<li><strong>方向判断与国内一级市场创投含义</strong>：国内通用 MaaS、泛办公协同与浅层 Agent 平台（连百度都在收缩整合）已对创业公司彻底关门；本土 VC 应聚焦<strong>依托高性价比 MaaS 底座切入垂直复杂业务流的企业级 Agent</strong>，以及<strong>面向异构/存量非 HBM 芯片的极致推理编译与算力调度软件</strong>。</li>
+<li><strong>证据链</strong>：<a href="https://zhidx.com/p/620970.html" target="_blank" rel="noopener noreferrer">智东西现场实录</a> &amp; <a href="https://www.chinastarmarket.cn/detail/2564098" target="_blank" rel="noopener noreferrer">科创板日报一线</a> &amp; <a href="https://www.geekpark.net/news/375499" target="_blank" rel="noopener noreferrer">极客公园</a>（<code>VERIFIED_T2_CROSS</code>）</li>
+</ul>
+<h4 id="2-2644">[2] 国产算力与存储链产融大协同：长鑫 26.44 亿港元入股中兴通讯，致真存储/悉智/埃复嘉单日三连融</h4>
+<ul>
+<li><strong>标签</strong>：<code>ai_core.compute_chips</code> ｜ <code>阶段：近期可行</code> ｜ <code>阶段指向：加速成熟</code> ｜ <code>维度：国内二级 + 一级融资</code> ｜ <code>地域：CN</code> ｜ <code>真实发生日：2026-12-16</code></li>
+<li><strong>一手事实与数据</strong>：① 二级市场侧，<strong>中兴通讯（0763.HK）</strong> 公告<strong>长鑫存储技术（香港）</strong>拟认购约 <strong>1.48 亿股</strong>新 H 股、募资约 <strong>26.44 亿港元</strong>全额用于算力产品研发；<strong>晶合集成（688249.SH）</strong> 拟出资 1.5 亿元设景芯集成攻关硅中介层与混合键合 <strong>2.5D/3D 异构集成</strong>；<strong>南亚新材（688519.SH）</strong> 投资 <strong>8.2 亿元</strong>扩张 AI 覆铜板产能<sup><a href="https://m.sohu.com/a/1115950838_115479?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334" target="_blank" rel="noopener noreferrer" title="公告报道">[4]</a>,<a href="https://www.chinastarmarket.cn/detail/2563274" target="_blank" rel="noopener noreferrer" title="科创板日报">[17]</a></sup>；② 一级市场侧，<strong>致真存储</strong>完成鲁信创投领投<strong>数亿元 A 轮</strong>（8 英寸 MRAM 磁存储产线已于 2026 Q1 通线，冲刺 12 英寸）；<strong>悉智科技</strong>完成智微基金/广汽资本等<strong>近 1.5 亿元 A+ 轮</strong>（车规级 SiC/GaN 高频电源模块量产）；<strong>埃复嘉科技</strong>完成复旦科创领投<strong>近千万元种子轮</strong>（AI 精密光学与高速光互联）<sup><a href="https://www.chinastarmarket.cn/detail/2564187" target="_blank" rel="noopener noreferrer" title="科创板日报">[6]</a>,<a href="https://www.chinastarmarket.cn/detail/2564201" target="_blank" rel="noopener noreferrer" title="科创板日报">[18]</a>,<a href="https://www.chinastarmarket.cn/detail/2564198" target="_blank" rel="noopener noreferrer" title="科创板日报">[19]</a></sup>。</li>
+<li><strong>对比已有认知的变化（Delta）</strong>：强力呼应昨日（12-15）英伟达停供合规卡与海光发布深算四号，且进一步延伸至<strong>国产存储巨头（长鑫）以股权深度绑定算力整机龙头（中兴）+ 晶圆代工（晶合集成）补齐 2.5D/3D 先进封装短板 + 一级市场补齐新型磁存储/高频电源/硅光光学器件</strong>。</li>
+<li><strong>方向判断与国内一级市场创投含义</strong>：国产算力替代已从“单点芯片”演进为“存储+封装+基板+电源+光互联”全栈生态闭环，建议优先关注<strong>已过工程验证/通线的新型存储（MRAM/存算一体）、2.5D/3D 先进封装配套材料与精密硅光器件</strong>。</li>
+<li><strong>证据链</strong>：<a href="https://www.chinastarmarket.cn/detail/2564187" target="_blank" rel="noopener noreferrer">科创板日报（致真存储）</a> &amp; <a href="https://www.chinastarmarket.cn/detail/2564201" target="_blank" rel="noopener noreferrer">科创板日报（悉智/埃复嘉）</a> &amp; <a href="https://m.sohu.com/a/1115950838_115479?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334" target="_blank" rel="noopener noreferrer">公告报道（中兴/晶合）</a>（<code>VERIFIED_T2_CROSS</code>）</li>
+</ul>
+<h4 id="3-api-35">[3] 国内具身智能出现“模型 API 拆分出售”新范式，宇树 35 亿现金管理与曦华过聆讯折射退出分化</h4>
+<ul>
+<li><strong>标签</strong>：<code>ai_core.edge_embodied</code> ｜ <code>阶段：未来热点</code> ｜ <code>阶段指向：加速成熟</code> ｜ <code>维度：商业模式演进 + 国内二级</code> ｜ <code>地域：CN</code> ｜ <code>真实发生日：2026-12-16</code></li>
+<li><strong>一手事实与数据</strong>：① 据投中网深度调研，国内具身智能正尝试打破“必须卖整机”的重资产桎梏，开始将具身大脑能力拆分为独立 API/MaaS 出售——破壳机器人 <strong>RoboAPI</strong> 上线一个月全球动作调用量突破 <strong>330 万次</strong>，自变量开放 <strong>WALL-API-1.0</strong>，零次方推出 <strong>Picking API</strong>，原力灵机上线付费 <strong>MaaS</strong> 平台<sup><a href="https://www.chinaventure.com.cn/news/114-20261216-394487.html" target="_blank" rel="noopener noreferrer" title="投中网">[8]</a></sup>；② 资本与退出端，<strong>宇树科技（688836.SH）</strong> 公告拟用最高 <strong>35 亿元</strong>闲置募集资金（占募资净额 59%）做保本理财，回应称按三年募投进度动态调整；端侧 AI 芯片商<strong>曦华科技</strong>通过港交所主板聆讯（上半年智能座舱控制单元收入破亿）<sup><a href="https://www.chinastarmarket.cn/detail/2563348" target="_blank" rel="noopener noreferrer" title="科创板日报">[9]</a>,<a href="https://www.chinastarmarket.cn/detail/2563318" target="_blank" rel="noopener noreferrer" title="科创板日报">[15]</a></sup>。</li>
+<li><strong>对比已有认知的变化（Delta）</strong>：对照 <code>edge_embodied.md</code> 与 <code>12-16</code> 具身洗牌复盘，今天首次看到中国具身产业链出现<strong>“软硬解耦”商业雏形</strong>——正如大模型时代云 API 催生轻资产软件生态，具身模型若能通过标准 Picking/Action API 跨本体复用，将大幅改善具身初创的毛利结构。</li>
+<li><strong>方向判断与国内一级市场创投含义</strong>：密切跟踪“具身模型 API/MaaS”的真实付费留存（目前多数仍在免费/测试期，跨本体泛化仍是核心考题）；硬件侧优先押注<strong>具备汽车/特种工业明确量产定点的端侧 AI 芯片与特种飞行器/机器人</strong>（如过聆讯的曦华科技与今日获超亿 B 轮的<strong>玮航科技</strong>）。</li>
+<li><strong>证据链</strong>：<a href="https://www.chinaventure.com.cn/news/114-20261216-394487.html" target="_blank" rel="noopener noreferrer">投中网（具身模型拆分出售）</a> &amp; <a href="https://www.chinastarmarket.cn/detail/2563348" target="_blank" rel="noopener noreferrer">科创板日报（宇树/曦华）</a>（<code>VERIFIED_T2_CROSS</code>）</li>
+</ul>
+<h4 id="4-openai-125-anthropic-jalapeno-rubin-17-anthropicarm-ai-mhs">[4] [海外对标] OpenAI 1.25 万亿私募遇冷遭 Anthropic 上市分流 × 自研芯片 Jalapeño 预览每瓦性能达 Rubin 17 倍 × Anthropic/Arm 推物理 AI 标准 MHS</h4>
+<ul>
+<li><strong>标签</strong>：<code>ai_core.foundation_models</code> &amp; <code>ai_core.compute_chips</code> &amp; <code>ai_core.edge_embodied</code> ｜ <code>阶段：基座红海 / 推理与物理加速</code> ｜ <code>阶段指向：格局重塑</code> ｜ <code>维度：海外融资 + 硬件标准</code> ｜ <code>地域：US / GLOBAL</code> ｜ <code>真实发生日：2026-12-16</code>–<code>17</code></li>
+<li><strong>一手事实与数据</strong>：① <strong>OpenAI</strong> 新一轮私募遇冷，募资规模由 300 亿缩至 <strong>200 亿美元</strong>、估值目标由至少 1.4 万亿下调至 <strong>1.25 万亿美元</strong>，11 月敲定 110 亿后余款推进受阻，投资者大量转向刚上市且市值冲破 <strong>1.5 万亿美元</strong>的 <strong>Anthropic</strong>；但硬件侧，SemiAnalysis InferenceX 预览显示 OpenAI 联合博通/天弘设计的推理芯片 <strong>Jalapeño</strong> 在特定测试条件下每瓦性能达 <strong>NVIDIA Vera Rubin NVL72 的 17 倍</strong><sup><a href="https://www.cls.cn/detail/2564411" target="_blank" rel="noopener noreferrer" title="财联社">[10]</a>,<a href="https://zhidx.com/p/620801.html" target="_blank" rel="noopener noreferrer" title="芯东西">[11]</a></sup>；② <strong>Anthropic 联手 Arm</strong> 与 HHMI 发布<strong>模型硬件标准（MHS）</strong>，让 Agent 统一操控工业机器人与传感器；具身明星 <strong>Physical Intelligence (PI)</strong> 基于<strong>阿里开源 Qwen3-8B</strong> 发布动作原生模型 <strong>$\pi1$</strong>，自主连续执行复杂物理任务近 <strong>7 分钟</strong><sup><a href="https://www.cls.cn/detail/2564302" target="_blank" rel="noopener noreferrer" title="财联社">[12]</a>,<a href="https://www.163.com/dy/article/LEBAGUKA05568W0A.html" target="_blank" rel="noopener noreferrer" title="网易科技">[20]</a></sup>。</li>
+<li><strong>对比已有认知的变化（Delta）</strong>：① 证实 <code>foundation_models.md</code> 的资本规律——一旦头部模型公司登陆二级市场（Anthropic），一级半/私募市场的天价估值溢价立刻面临流动性挤压；② <strong>美国顶级具身实验室 PI 直接选用中国阿里 Qwen3-8B 作为基座</strong>，凸显中国开源模型在全球物理 AI 栈中的不可替代性。</li>
+<li><strong>方向判断与国内一级市场创投含义（【对国内市场映射】）</strong>：① 对国内拟上市或高估值 AI 独角兽的定价应更审慎，提前用港股/科创板二级可比估值倒推一级入场安全边际；② OpenAI 专用推理芯片“每瓦吞吐”路线与字节“无 HBM 旧芯跑视频”殊途同归，印证<strong>国产低成本专用推理芯片与 AI 硬件标准接口（对标 MHS）</strong>具备极高战略卡位价值。</li>
+<li><strong>证据链</strong>：<a href="https://www.cls.cn/detail/2564411" target="_blank" rel="noopener noreferrer">财联社（OpenAI 遇冷）</a> &amp; <a href="https://zhidx.com/p/620801.html" target="_blank" rel="noopener noreferrer">芯东西（Jalapeño 实测）</a> &amp; <a href="https://www.cls.cn/detail/2564302" target="_blank" rel="noopener noreferrer">财联社（Anthropic×Arm MHS）</a>（<code>VERIFIED_T2_CROSS</code>）</li>
+</ul>
+<hr />
+<h3 id="23-ai4sai-for-science">2.3 AI4S（AI for Science 自然科学 · 国内转化优先）</h3>
+<h4 id="5-3-d-4009">[5] 士泽生物获上海国投先导 + 深创投（携手社保基金）逾 3 亿元 D 轮，国家卫健委“十五五”新增 4,009 台大型医用设备</h4>
+<ul>
+<li><strong>标签</strong>：<code>ai4s.bio_pharma</code> ｜ <code>阶段：近期可行</code> ｜ <code>阶段指向：强化验证</code> ｜ <code>维度：创投融资 + 国家政策</code> ｜ <code>地域：CN</code> ｜ <code>真实发生日：2026-12-16</code></li>
+<li><strong>一手事实与数据</strong>：① 苏州 iPSC 细胞新药龙头<strong>士泽生物</strong>（北大李翔创立）完成<strong>逾 3 亿元人民币 D 轮融资</strong>，由<strong>上海国投先导与深创投（携手社保湾区科创基金）</strong>联合领投，礼来亚洲、启明创投、峰瑞资本、凯莱英等 10 余家机构跟投；其首发帕金森细胞药 XS411 已完成全国多中心 II 期全部 30 例入组，并获美国 FDA 快速通道（FTD）与再生医学先进疗法（RMAT）认定<sup><a href="https://www.chinastarmarket.cn/detail/2564192" target="_blank" rel="noopener noreferrer" title="科创板日报">[7]</a>,<a href="https://www.chinaventure.com.cn/news/111-20261216-394494.html" target="_blank" rel="noopener noreferrer" title="投中网">[21]</a></sup>；② 同日，CNS 创新药企<strong>斯莱普泰</strong>完成华泰金斯瑞/招商局创投/粤开资本联合投资的 <strong>A+ 轮</strong>；③ 政策端，<strong>国家卫健委</strong>印发“十五五”大型医用设备配置规划，全国新增配置 <strong>4,009 台（较“十四五”+10%）</strong><sup><a href="https://www.cls.cn/detail/2564352" target="_blank" rel="noopener noreferrer" title="财联社">[13]</a></sup>。</li>
+<li><strong>对比已有认知的变化（Delta）</strong>：强化 <code>bio_pharma.md</code>“国内生物医药一级融资向临床 II 期硬数据与 FDA 国际化资质集中”的判断——士泽生物一年内连获 5 亿 C/C+ 轮与逾 3 亿 D 轮且吸引社保湾区科创基金直接下场，说明国家耐心资本对<strong>具备临床确定性与出海潜力的前沿生物医药平台</strong>给予极高溢价。</li>
+<li><strong>方向判断与国内一级市场创投含义</strong>：国内看生命科学与医疗 AI，应紧密跟随<strong>“临床 II 期硬数据 + 国家级/地方先导母基金背书”</strong>主线，同时关注“十五五”4,009 台大型医用设备扩容对<strong>高端医疗影像 AI 与国产精准诊疗设备</strong>的直接采购拉动。</li>
+<li><strong>证据链</strong>：<a href="https://www.chinastarmarket.cn/detail/2564192" target="_blank" rel="noopener noreferrer">科创板日报（士泽生物）</a> &amp; <a href="https://www.chinaventure.com.cn/news/111-20261216-394494.html" target="_blank" rel="noopener noreferrer">投中网（士泽生物/斯莱普泰）</a>（<code>VERIFIED_T2_CROSS</code>）</li>
+</ul>
+<hr />
+<h3 id="24-ai4ssai-for-social-science">2.4 AI4SS（AI for Social Science 社会科学与治理合规 · 国内政企优先）</h3>
+<h4 id="6-ai-225-16">[6] 国内监管与资本合规双线推进：上海生成式 AI 备案累计达 225 款，上交所深化科创板“1+6”并购重组改革</h4>
+<ul>
+<li><strong>标签</strong>：<code>ai4ss.law_policy_governance</code> ｜ <code>阶段：近期可行</code> ｜ <code>阶段指向：强化验证</code> ｜ <code>维度：国内政策监管</code> ｜ <code>地域：CN</code> ｜ <code>真实发生日：2026-12-16</code></li>
+<li><strong>一手事实与数据</strong>：① 据“网信上海”通报，截至 12 月 16 日<strong>上海市新增 12 款</strong>已完成备案的生成式 AI 服务，全市累计完成 <strong>225 款</strong>备案<sup><a href="https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeimhs7952967.shtml" target="_blank" rel="noopener noreferrer" title="新浪财经/网信上海">[22]</a></sup>；② <strong>上交所党委会议</strong>明确深入推进科创板“1+6”改革，全面落实再融资与并购重组改革举措，严把入口关、健全全链条打假防假机制<sup><a href="https://www.cls.cn/detail/2564352" target="_blank" rel="noopener noreferrer" title="财联社">[13]</a></sup>；③ 海外合规对标方面，大模型可解释性审计初创 <strong>Goodfire</strong> 获 NEA 领投 <strong>2 亿美元 C 轮</strong>（估值 21 亿美元），印证全球 AI 安全审计与合规评测正形成独立百亿级赛道<sup><a href="https://finance.sina.com.cn/stock/zqgd/2026-12-16/doc-inkehyst9230252.shtml" target="_blank" rel="noopener noreferrer" title="新浪财经">[23]</a></sup>。</li>
+<li><strong>对比已有认知的变化（Delta）</strong>：上海单城生成式 AI 备案突破 225 款，表明国内大模型与垂直行业应用的合规准入已进入高频常态化阶段；叠加 Goodfire 21 亿美元估值与此前 Runlayer/Aurascape 连续大额融资，国内外合规评测与安全审计需求正同步放量。</li>
+<li><strong>方向判断与国内一级市场创投含义</strong>：重点关注<strong>服务国内金融/政务/医疗生成式 AI 备案与持续内容安全审计的国产合规治理工具</strong>，以及受益于科创板“1+6”与并购重组政策的硬科技整合机会。</li>
+<li><strong>证据链</strong>：<a href="https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeimhs7952967.shtml" target="_blank" rel="noopener noreferrer">新浪财经/网信上海</a> &amp; <a href="https://www.cls.cn/detail/2564352" target="_blank" rel="noopener noreferrer">财联社（上交所/社保办法）</a>（<code>VERIFIED_T2_CROSS</code>）</li>
+</ul>
+<hr />
+<h2 id="_2">三、二级市场龙头信号 → 国内一级市场映射（国内为主，海外对标）</h2>
+<h3 id="31-a">3.1 国内二级市场龙头与准二级生态锚点（A 股 / 港股 / 科创板 — 每日必填）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>跟踪标的（国内龙头/代码）</th>
+<th>今日关键信号（商业化/入股/扩产/聆讯/收缩）</th>
+<th>映射至国内一级赛道</th>
+<th>对国内一级市场创投的支撑 / 预警 / 退出含义</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>字节跳动 / 火山引擎 (国内准二级锚点)</strong></td>
+<td>大模型业务 <strong>ARR 破 500 亿元</strong>、豆包日均 Tokens 400 万亿、豆包工作/飞书 ARR 破 65 亿；发 Seed-World 1.0 与无 HBM 视频推理</td>
+<td><code>ai_core.enterprise_apps</code>, <code>multimodal_world</code></td>
+<td><strong>强商业验证 + 生态挤压</strong>：证实中国 B 端 AI 真付费，但压缩通用办公/浅层视频工具空间，利好垂直交付 Agent 与异构低成本推理</td>
+<td><a href="https://zhidx.com/p/620970.html" target="_blank" rel="noopener noreferrer">智东西</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><strong>中兴通讯 (0763.HK / 000063.SZ)</strong></td>
+<td>公告<strong>长鑫存储（香港）</strong>拟斥资 <strong>26.44 亿港元</strong>认购新 H 股，全额用于算力产品研发</td>
+<td><code>ai_core.compute_chips</code>, <code>ai_infra_runtime</code></td>
+<td><strong>强产融协同</strong>：国产存储龙头与算力整机巨头股权绑定，加速国产算力服务器供应链起量</td>
+<td><a href="https://m.sohu.com/a/1115950838_115479?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334" target="_blank" rel="noopener noreferrer">公告报道</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><strong>晶合集成 (688249.SH) &amp; 南亚新材 (688519.SH)</strong></td>
+<td>晶合集成设景芯集成攻关 2.5D/3D 异构集成；南亚新材投 <strong>8.2 亿元</strong>扩产 AI 覆铜板；半导体 ETF 破 2,000 亿举牌艾森股份</td>
+<td><code>ai_core.compute_chips</code></td>
+<td><strong>强供应链支撑</strong>：国内先进封装与 AI 基板产能全面扩张，提升一级市场封装材料/精密光学/新型存储项目导入确定性</td>
+<td><a href="https://www.chinastarmarket.cn/detail/2563274" target="_blank" rel="noopener noreferrer">科创板日报</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><strong>宇树科技 (688836.SH)</strong></td>
+<td>公告拟用最高 <strong>35 亿元</strong>闲置募集资金（占净额 59%）购买保本理财，回应按三年进度动态调整</td>
+<td><code>ai_core.edge_embodied</code></td>
+<td><strong>冰火分化信号</strong>：头部具身上市后资金极其充裕，但市场开始严审研发转化与订单兑现节奏，未上市整机融资门槛进一步抬高</td>
+<td><a href="https://www.chinastarmarket.cn/detail/2563348" target="_blank" rel="noopener noreferrer">科创板日报</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><strong>曦华科技 (港交所过聆讯)</strong></td>
+<td>正式通过港交所主板上市聆讯，上半年智能座舱控制单元收入破亿，进比亚迪/上汽供应链</td>
+<td><code>ai_core.edge_embodied</code>, <code>compute_chips</code></td>
+<td><strong>港股退出样本</strong>：验证具备车规级量产收入的国产端侧 AI 芯片具备清晰港股退出通道</td>
+<td><a href="https://www.chinastarmarket.cn/detail/2563318" target="_blank" rel="noopener noreferrer">科创板日报</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><strong>百度集团 (9888.HK)</strong></td>
+<td>确认原独立文心智能体平台 12 月 31 日停服，能力整合至数字人平台“百度一镜”</td>
+<td><code>ai_core.agents_workflows</code></td>
+<td><strong>红海收缩预警</strong>：缺乏高留存场景的独立浅层智能体平台难以单独存活，倒逼行业向刚需交付闭环收敛</td>
+<td><a href="https://36kr.com/newsflashes/4114574908098306" target="_blank" rel="noopener noreferrer">36氪</a> (<code>T2</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="32">3.2 海外二级市场标杆（美股锚点对标 — 精选补充）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>跟踪标的（海外参照）</th>
+<th>今日关键信号（估值/芯片/标准）</th>
+<th>对标国内一级赛道</th>
+<th>对中国本土创投与供应链的映射含义</th>
+<th>一手来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Anthropic (已上市) &amp; Arm (ARM)</strong></td>
+<td>Anthropic 市值破 1.5 万亿分流 OpenAI 私募资金；联手 Arm 发布物理 AI 接口标准 <strong>MHS</strong></td>
+<td><code>ai_core.edge_embodied</code>, <code>agents_workflows</code></td>
+<td><strong>估值锚与标准参照</strong>：二级高流动性重塑一级估值纪律；MHS 提示国内具身与工业机器人应提前关注跨设备标准协议</td>
+<td><a href="https://www.cls.cn/detail/2564302" target="_blank" rel="noopener noreferrer">财联社</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><strong>OpenAI (非上市锚点) &amp; NVIDIA (NVDA)</strong></td>
+<td>OpenAI 私募估值下调至 1.25 万亿遇冷；自研芯片 Jalapeño 特定测试每瓦性能预览达 Rubin 17 倍</td>
+<td><code>ai_core.compute_chips</code>, <code>foundation_models</code></td>
+<td><strong>推理架构启示</strong>：专用推理芯片“每瓦吞吐”成核心胜负手，利好国内高能效推理芯片与近存/磁存储创新</td>
+<td><a href="https://www.cls.cn/detail/2564411" target="_blank" rel="noopener noreferrer">财联社</a> &amp; <a href="https://zhidx.com/p/620801.html" target="_blank" rel="noopener noreferrer">芯东西</a> (<code>T2</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_3">四、一级市场投融资与核心人才流动速览（国内项目置顶）</h2>
+<h3 id="41-05_outputsfunding_tablesfunding_mastercsv">4.1 今日重点投融资（国内项目置顶，海外精选后置；已同步写入 <code>05_outputs/funding_tables/funding_master.csv</code>）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>真实公告日</th>
+<th>项目名称（含地域标签）</th>
+<th>赛道 (<code>track_id</code>)</th>
+<th>成熟度</th>
+<th>轮次 / 金额 / 估值口径</th>
+<th>领投及主要投资方（标明 VC/CVC/国资属性）</th>
+<th>创投视角一句话生态位与亮点</th>
+<th>来源（公众号/一手官宣）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2026-12-16</code></td>
+<td><strong>士泽生物</strong> <code>[国内]</code></td>
+<td><code>ai4s.bio_pharma</code></td>
+<td>近期可行</td>
+<td>D 轮 / <strong>逾 3 亿元人民币</strong></td>
+<td>上海国投先导、深创投（携手社保湾区科创基金，国资）领投；礼来亚洲、启明、峰瑞、凯莱英等跟投</td>
+<td>iPSC 神经细胞药龙头，帕金森管线完成 II 期入组并获 FDA FTD/RMAT 认定</td>
+<td><a href="https://www.chinastarmarket.cn/detail/2564192" target="_blank" rel="noopener noreferrer">科创板日报</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><code>2026-12-16</code></td>
+<td><strong>致真存储</strong> <code>[国内]</code></td>
+<td><code>ai_core.compute_chips</code></td>
+<td>近期可行</td>
+<td>A 轮 / <strong>数亿元人民币</strong></td>
+<td>鲁信创投（国资）领投；青岛城投、山东财金、融沛资本、彼岸时代跟投</td>
+<td>王戈飞团队深耕自旋磁存储 MRAM，8 英寸专用产线已通线并冲刺 12 英寸工艺</td>
+<td><a href="https://www.chinastarmarket.cn/detail/2564187" target="_blank" rel="noopener noreferrer">科创板日报</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><code>2026-12-16</code></td>
+<td><strong>悉智科技</strong> <code>[国内]</code></td>
+<td><code>ai_core.compute_chips</code></td>
+<td>近期可行</td>
+<td>A+ 轮 / <strong>近 1.5 亿元人民币</strong></td>
+<td>智微基金领投；和利资本、广汽资本（CVC）、芯禾资本跟投</td>
+<td>车规级 SiC/GaN 功率与高频电源模块量产商，台达研发背景团队</td>
+<td><a href="https://www.chinastarmarket.cn/detail/2564201" target="_blank" rel="noopener noreferrer">科创板日报</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><code>2026-12-16</code></td>
+<td><strong>玮航科技</strong> <code>[国内]</code></td>
+<td><code>ai_core.edge_embodied</code></td>
+<td>近期可行</td>
+<td>B 轮 / <strong>超亿元人民币</strong></td>
+<td>盛世投资领投；清控银杏、雅榕创投跟投</td>
+<td>清华车辆与运载学院孵化，全栈自研大推力涵道风扇百米高空系留灭火 eVTOL</td>
+<td><a href="https://www.chinaventure.com.cn/news/110-20261216-394493.html" target="_blank" rel="noopener noreferrer">投中网</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><code>2026-12-16</code></td>
+<td><strong>埃复嘉科技</strong> <code>[国内]</code></td>
+<td><code>ai_core.compute_chips</code></td>
+<td>未来热点</td>
+<td>种子轮 / <strong>近千万元人民币</strong></td>
+<td>复旦科创（院所/国资）领投；天际资本、优势星启点跟投</td>
+<td>2026-10 新设，聚焦 AI 精密光学与高速光互联核心器件产业化</td>
+<td><a href="https://www.chinastarmarket.cn/detail/2564198" target="_blank" rel="noopener noreferrer">科创板日报</a> (<code>T2</code>)</td>
+</tr>
+<tr>
+<td><code>2026-12-16</code></td>
+<td><strong>Goodfire</strong> <code>[海外对标]</code></td>
+<td><code>ai_core.data_security_eval</code></td>
+<td>近期可行</td>
+<td>C 轮 / <strong>2 亿美元</strong>（估值 21 亿）</td>
+<td>NEA 领投</td>
+<td>专注大模型机理可解释性与安全对齐审计，OpenAI 官方合作安全审计机构</td>
+<td><a href="https://finance.sina.com.cn/stock/zqgd/2026-12-16/doc-inkehyst9230252.shtml" target="_blank" rel="noopener noreferrer">新浪财经</a> (<code>T2</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="42-ai">4.2 国内重点创业团队与 AI 顶级人才流动</h3>
+<ul>
+<li><strong>王戈飞（致真存储创始人）</strong> <code>[国内]</code>：深耕磁存储与自旋电子学近十年，带领 80+ 人团队建成青岛 8 英寸 MRAM 专用产线并在 2026 Q1 通线，获鲁信创投等地方产业资本数亿元 A 轮重注<sup><a href="https://www.chinastarmarket.cn/detail/2564187" target="_blank" rel="noopener noreferrer" title="科创板日报">[6]</a></sup>。</li>
+<li><strong>李翔（士泽生物创始人，北大生命科学学院背景）</strong> <code>[国内]</code>：专注 iPSC 衍生细胞新药研发 16 年、全职归国创业，带队实现三条管线进 II 期注册临床并获上海国投先导+社保湾区科创基金 D 轮加持<sup><a href="https://www.chinastarmarket.cn/detail/2564192" target="_blank" rel="noopener noreferrer" title="科创板日报">[7]</a></sup>。</li>
+</ul>
+<hr />
+<h2 id="_4">五、前沿技术与国内政策/地方产业雷达（简评）</h2>
+<ul>
+<li><strong>【国内政策 / 耐心资本与医用设备】</strong> <strong>《全国社会保障基金境内投资管理办法》</strong>（2027-01-01 施行）+ <strong>上交所科创板“1+6”与并购重组改革</strong> + <strong>国家卫健委“十五五”新增 4,009 台大型医用设备</strong> + <strong>上海生成式 AI 备案累计 225 款</strong>：分别从资金端、退出端、医疗采购端与合规端构成对国内硬科技与 AI 创投的组合利好。</li>
+<li><strong>【前沿技术 / 具身与物理 AI】</strong> <strong>Physical Intelligence $\pi1$（基于阿里 Qwen3-8B）</strong>：采用“动作原生”预训练可连续自主执行近 7 分钟复杂物理任务；叠加 <strong>Anthropic × Arm 物理 AI 标准 MHS</strong> 与 <strong>字节 Seed-World 1.0 Preview</strong>，物理 AI 正从单任务演示加速迈向长程自主与标准协议阶段（归类：未来热点）。</li>
+</ul>
+<hr />
+<h2 id="_5">六、知识图谱入库回执与候选专题线索</h2>
+<ul>
+<li><strong>核验底稿目录</strong>：<code>04_data_archive/daily_verified/2026-12-17/</code></li>
+<li><strong>本日新增图谱记录</strong>：<code>nodes</code> +15 条（累计 <code>115</code>） / <code>edges</code> +5 条（累计 <code>44</code>） / <code>signal_ledger</code> +10 条（累计 <code>53</code>） / <code>funding_master.csv</code> +6 笔（国内 5 笔 / 海外 1 笔，累计 <code>26</code>），<code>validate_kg.py</code> 强校验通过（<strong>0 Error</strong>）。</li>
+<li><strong>媒体直采回执</strong>：<code>fetch_domestic_media.py</code>（v2）9.3 秒扫描 <code>243</code> 篇 48h 窗内新文（103 篇附 500 字正文摘要），有效命中国内白名单媒体 <code>15</code> 家。</li>
+<li><strong>候选周报专题线索</strong>：<strong>《从 500 亿 ARR 到无 HBM 推理：中国企业级 AI 商业化拐点与具身模型 API 化新生态》</strong>。</li>
+</ul>
+<hr />
+<h2 id="gbt-7714-2015">参考文献（GB/T 7714-2015 顺序编码制）</h2>
+<p>[1] 芯东西 / 智东西. 火山引擎总裁谭待：Seedance 3.0 预计春节前后发，字节大模型 ARR 破 500 亿元[EB/OL]. (2026-12-16)[2026-12-17]. https://zhidx.com/p/620970.html.<br />
+[2] 科创板日报. 从 Seedance 2.6 到世界模型，看火山引擎原动力大会上的 AI 新风向[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinastarmarket.cn/detail/2564098.<br />
+[3] 36氪快讯. 百度回应文心智能体平台将停运：相关能力已并入数字人平台[EB/OL]. (2026-12-16)[2026-12-17]. https://36kr.com/newsflashes/4114574908098306.<br />
+[4] 搜狐财经. 中兴通讯获长鑫香港 26.44 亿港元认购 H 股，晶合集成布局 3D 异构集成[EB/OL]. (2026-12-16)[2026-12-17]. https://m.sohu.com/a/1115950838_115479?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334.<br />
+[5] 东方财富网. 半导体主题 ETF 总规模突破 2000 亿元，头部 ETF 密集举牌核心标的[EB/OL]. (2026-12-17)[2026-12-17]. https://fund.eastmoney.com/a/202612173957254143.html.<br />
+[6] 科创板日报. 致真存储完成数亿元 A 轮融资，鲁信创投领投[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinastarmarket.cn/detail/2564187.<br />
+[7] 科创板日报. 士泽生物完成超 3 亿元 D 轮融资，上海国投先导、深创投领投[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinastarmarket.cn/detail/2564192.<br />
+[8] 投中网. 机器人的能力开始拆分出售：具身智能出现独立于整机销售的模型生意[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinaventure.com.cn/news/114-20261216-394487.html.<br />
+[9] 科创板日报. 35 亿元！宇树拟用闲置募集资金购买保本理财产品[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinastarmarket.cn/detail/2563348.<br />
+[10] 财联社. AI 圈风向变了！曾经抢着投的 OpenAI，新一轮融资竟遇冷[EB/OL]. (2026-12-17)[2026-12-17]. https://www.cls.cn/detail/2564411.<br />
+[11] 芯东西 / 智东西. OpenAI 首款 AI 芯片 Jalapeño 实测预览：每瓦性能最高达英伟达 Rubin 17 倍[EB/OL]. (2026-12-16)[2026-12-17]. https://zhidx.com/p/620801.html.<br />
+[12] 财联社. Anthropic 联手 Arm 推进物理 AI 标准 MHS，英飞凌、亚马逊等巨头纷纷入局[EB/OL]. (2026-12-17)[2026-12-17]. https://www.cls.cn/detail/2564302.<br />
+[13] 财联社早报. 上交所深化科创板“1+6”改革；新版全国社保基金投资办法发布；卫健委“十五五”新增 4009 台大型医用设备[EB/OL]. (2026-12-17)[2026-12-17]. https://www.cls.cn/detail/2564352.<br />
+[14] 投中网. 玮航科技完成超亿元 B 轮融资，盛世投资领投[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinaventure.com.cn/news/110-20261216-394493.html.<br />
+[15] 科创板日报. 曦华科技通过港交所聆讯，上半年智能座舱控制单元收入破亿[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinastarmarket.cn/detail/2563318.<br />
+[16] 极客公园. 字节发布 Seedance 2.6，大模型 ARR 突破 500 亿元；豆包工作 DAU 破 1200 万[EB/OL]. (2026-12-17)[2026-12-17]. https://www.geekpark.net/news/375499.<br />
+[17] 科创板日报. 投资 8.2 亿元扩张覆铜板产能，南亚新材押注 AI 与汽车电子赛道[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinastarmarket.cn/detail/2563274.<br />
+[18] 科创板日报. 悉智科技完成近 1.5 亿元 A+ 轮融资，智微基金领投[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinastarmarket.cn/detail/2564201.<br />
+[19] 科创板日报. 埃复嘉科技完成近千万元种子轮融资，复旦科创领投[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinastarmarket.cn/detail/2564198.<br />
+[20] 网易科技. Physical Intelligence 基于阿里 Qwen3-8B 发布新一代动作原生具身基础模型 π1[EB/OL]. (2026-12-16)[2026-12-17]. https://www.163.com/dy/article/LEBAGUKA05568W0A.html.<br />
+[21] 投中网. 士泽生物完成逾 3 亿元 D 轮融资，上海国投先导与深创投联合领投[EB/OL]. (2026-12-16)[2026-12-17]. https://www.chinaventure.com.cn/news/111-20261216-394494.html.<br />
+[22] 新浪财经 / 网信上海. 上海市新增 12 款生成式人工智能服务备案，全市累计达 225 款[EB/OL]. (2026-12-16)[2026-12-17]. https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeimhs7952967.shtml.<br />
+[23] 新浪财经. AI 安全审计公司 Goodfire 完成 2 亿美元 C 轮融资，估值达 21 亿美元[EB/OL]. (2026-12-16)[2026-12-17]. https://finance.sina.com.cn/stock/zqgd/2026-12-16/doc-inkehyst9230252.shtml.</p></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+</body>
+</html>

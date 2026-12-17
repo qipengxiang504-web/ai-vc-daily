@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AI Core 时序演进图与 8 大子赛道全景（2023–2026） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../../../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../../../index.html">今日日报</a>
+        <a class="nav-link " href="../../../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../../../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../../../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../../../funding.html">融资台账</a>
+        <a class="nav-link " href="../../../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="ai-core-8-20232026">AI Core 时序演进图与 8 大子赛道全景（2023–2026）</h1>
+<blockquote>
+<p><strong>定位</strong>：AI Core 主赛道全景演进总图。揭示 8 个子赛道如何按时间顺序在<strong>“旧瓶颈解决 → 新瓶颈涌现”</strong>的因果链中依次诞生与成熟，并给出 2026 年底的一级市场生态位坐标。<br />
+<strong>引文规范</strong>：GB/T 7714-2015 顺序编码制，点击上角标直达原始网站。</p>
+</blockquote>
+<hr />
+<h2 id="ai-core-8">一、AI Core 8 大子赛道因果时序演进全景图</h2>
+<div class="mermaid-box"><div class="mermaid">flowchart TD
+    subgraph G0[&quot;2023 起源层 [历史起源锚点]&quot;]
+        FM0[&quot;基础模型预训练范式确立&lt;br/&gt;(GPT-4 / Pre-training Scaling)&lt;br/&gt;痛点: 算力荒 + 成本高 + 仅能对话&quot;]
+    end
+
+    subgraph G1[&quot;2024 降本与硬件扩张层&quot;]
+        CC1[&quot;compute_chips: 算力集群扩建&lt;br/&gt;GPU万卡→十万卡 | CoWoS/HBM卡点初现&quot;]
+        FM1[&quot;foundation_models: 推理成本暴跌280x&lt;br/&gt;长上下文 + 开源模型平权&quot;]
+        MM1[&quot;multimodal_world: 原生多模态/视频生成&lt;br/&gt;突破纯文本模态上限&quot;]
+    end
+
+    subgraph G2[&quot;2025 推理范式与系统优化层&quot;]
+        FM2[&quot;Test-time Compute 推理模型 + 中国开源崛起&lt;br/&gt;(DeepSeek-R1 / Qwen / Kimi)&quot;]
+        INF2[&quot;ai_infra_runtime: 推理引擎与缓存优化&lt;br/&gt;解决长思维链带来的高延迟与算力浪费&quot;]
+        DATA2[&quot;data_security_eval: 专家数据与RL环境兴起&lt;br/&gt;解决互联网文本见顶的数据墙&quot;]
+        CC2[&quot;1.6T光互联/液冷/定制ASIC加速&lt;br/&gt;解决十万卡集群互联墙与散热墙&quot;]
+    end
+
+    subgraph G3[&quot;2026 Agent爆发与物理落地层&quot;]
+        AG3[&quot;agents_workflows: Agent占全网Token 79-80%&lt;br/&gt;Opus 4.5/5.5 + GPT-5.6/6 触发长程自主执行&quot;]
+        APP3[&quot;enterprise_apps: 企业部署达1,768亿美元&lt;br/&gt;Coding(340亿)领跑，AI原生抢占77%应用支出&quot;]
+        EDGE3[&quot;edge_embodied: AI PC占59% / Meta眼镜占80%+&lt;br/&gt;全球人形机器人出货破3.8万台(中国占85-95%)&quot;]
+        GOV3[&quot;Agent运行安全/FinOps/内容水印成新刚需&lt;br/&gt;(加州SB 53 + 中国GB 45438-2025)&quot;]
+    end
+
+    FM0 --&gt; CC1 &amp; FM1 &amp; MM1
+    CC1 --&gt; CC2
+    FM1 --&gt; FM2 &amp; DATA2
+    FM2 --&gt; INF2 &amp; AG3
+    DATA2 --&gt; AG3 &amp; GOV3
+    INF2 --&gt; AG3
+    MM1 --&gt; EDGE3
+    AG3 --&gt; APP3 &amp; EDGE3 &amp; GOV3
+    CC2 -. 上游DRAM虹吸 .-&gt; EDGE3</div></div>
+
+<hr />
+<h2 id="8-2026">二、8 大子赛道时序起源与 2026 成熟度坐标总表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>子赛道 (<code>track_id</code>)</th>
+<th>起源触发点与解决的核心问题</th>
+<th>2024 → 2025 → 2026 关键跃迁</th>
+<th>2026 年底成熟度定性</th>
+<th>详细 Baseline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ai_core.foundation_models</code></td>
+<td>解决通用语言与复杂推理泛化；从预训练转向后训练/推理缩放</td>
+<td>2024 降本 280x<sup><a href="https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts" target="_blank" rel="noopener noreferrer" title="Stanford HAI 2025">[1]</a></sup> → 2025 推理模型+中国开源追平 → 2026 双寡头占 86% API 支出 + 中国占 89% 开源支出<sup><a href="https://menlovc.com/reports/" target="_blank" rel="noopener noreferrer" title="Menlo Ventures 2026">[2]</a></sup></td>
+<td><strong><span class="badge badge-red">红海</span></strong>（通用基座已极度红海，仅存寡头与开源巨头博弈）</td>
+<td><a href="../../../radar/baselines/ai_core/foundation_models.html">foundation_models.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.compute_chips</code></td>
+<td>解决集群扩张下的算力墙、内存墙、互联墙与能耗墙</td>
+<td>2024 Hopper 缺货 → 2025 Blackwell/定制 ASIC 放量 → 2026 Rubin/1.6T 光模块/GW 级供电成硬瓶颈<sup><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/" target="_blank" rel="noopener noreferrer" title="NVIDIA Q3 FY27">[3]</a>,<a href="https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity" target="_blank" rel="noopener noreferrer" title="Epoch AI">[4]</a></sup></td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（通用 GPU 红海，但<strong>光互联/CPO、液冷、定制 ASIC、国产替代</strong>正处核心兑现窗口）</td>
+<td><a href="../../../radar/baselines/ai_core/compute_chips.html">compute_chips.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.ai_infra_runtime</code></td>
+<td>解决推理成本高、Agent 并发沙箱与瞬态数据库缺失</td>
+<td>2024 vLLM/基础推理云 → 2025 开源 Token 暴增 → 2026 独立推理云破 10 亿 ARR，代码沙箱采纳率 11%→40%<sup><a href="https://menlovc.com/reports/" target="_blank" rel="noopener noreferrer" title="Menlo Ventures 2026">[2]</a></sup></td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（Agent 新基建正处高增速兑现期）</td>
+<td><a href="../../../radar/baselines/ai_core/ai_infra_runtime.html">ai_infra_runtime.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.agents_workflows</code></td>
+<td>解决从“单轮问答”走向“跨系统端到端任务交付”</td>
+<td>2024 简单工作流编排 → 2025.11 Opus 4.5 触发长程能力 → 2026.02 Agent 流量超人类，占全网 Token 79–80%<sup><a href="https://menlovc.com/reports/" target="_blank" rel="noopener noreferrer" title="Menlo Ventures 2026">[2]</a>,<a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener noreferrer" title="OpenRouter 2026">[5]</a></sup></td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（一级市场核心出手主航道）</td>
+<td><a href="../../../radar/baselines/ai_core/agents_workflows.html">agents_workflows.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.enterprise_apps</code></td>
+<td>检验模型能力在企业真实预算中的 PMF 与 ROI</td>
+<td>2024 85 亿 POC 试点 → 2025 330 亿 → 2026 773 亿应用支出（编程 340 亿领跑），但仅 37% 见 EBIT 改善<sup><a href="https://menlovc.com/reports/" target="_blank" rel="noopener noreferrer" title="Menlo Ventures 2026">[2]</a>,<a href="https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf" target="_blank" rel="noopener noreferrer" title="McKinsey 2026">[6]</a></sup></td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（浅套壳已成红海；具备系统连接+验证闭环的垂直/Agent 应用正处爆发窗口）</td>
+<td><a href="../../../radar/baselines/ai_core/enterprise_apps.html">enterprise_apps.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.data_security_eval</code></td>
+<td>解决互联网文本“数据墙”、Agent 评测与企业操作安全合规</td>
+<td>2024 传统标注 → 2025 专家数据爆发 → 2026 训练数据达 153 亿，RL 环境与 SB 53/GB 45438 合规成刚需<sup><a href="https://menlovc.com/reports/" target="_blank" rel="noopener noreferrer" title="Menlo Ventures 2026">[2]</a>,<a href="https://www.patronus.ai/resources/rl-environment-companies" target="_blank" rel="noopener noreferrer" title="Patronus RL">[7]</a></sup></td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（低端众包红海，<strong>专家数据、RL 环境与 Agent 安全/FinOps</strong> 近期高度可行）</td>
+<td><a href="../../../radar/baselines/ai_core/data_security_eval.html">data_security_eval.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.multimodal_world</code></td>
+<td>突破纯文本上限，建立对视觉、音视频与物理时空规律的建模</td>
+<td>2024 视频生成破圈 → 2025 音视频一体化与空间智能探索 → 2026 世界模型加速演进并向具身与仿真外溢</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong>（创意生成已卷成红海，<strong>物理世界模型与空间智能</strong>仍处前沿窗口）</td>
+<td><a href="../../../radar/baselines/ai_core/multimodal_world.html">multimodal_world.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.edge_embodied</code></td>
+<td>突破云端延迟/隐私，把智能延伸至随身终端与物理执行体</td>
+<td>2024 端侧小模型萌芽 → 2025 AI 眼镜起量 → 2026 AI PC 占 59%、人形机器人出货破 3.8 万台（中国占 85–95%）<sup><a href="https://counterpointresearch.com/en/reports/ai-advanced-pcs-to-surpass-half-of-global-shipments-in-2026" target="_blank" rel="noopener noreferrer" title="Counterpoint AI PC">[8]</a>,<a href="https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/" target="_blank" rel="noopener noreferrer" title="TechTarget Humanoid">[9]</a></sup></td>
+<td><strong><span class="badge badge-future">未来热点</span></strong>（消费眼镜与服务人形已起量，但通用工业具身操作模型 VLA 仍处 18–36 个月突破期）</td>
+<td><a href="../../../radar/baselines/ai_core/edge_embodied.html">edge_embodied.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="gbt-7714-2015">参考文献（GB/T 7714-2015）</h2>
+<ul>
+<li><code>[1]</code> Stanford HAI. The 2025 AI Index: State of AI in 10 Charts[EB/OL]. 2025-04[2026-12-11]. <a href="https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[2]</code> Menlo Ventures. 2026: The State of Enterprise AI[R/OL]. 2026-11-03[2026-12-11]. <a href="https://menlovc.com/reports/" target="_blank" rel="noopener noreferrer">官方报告</a>.</li>
+<li><code>[3]</code> NVIDIA Corporation. Q3 Fiscal 2027 Financial Results[EB/OL]. 2026-11[2026-12-11]. <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[4]</code> Epoch AI. Largest AI Data Centers by Power Capacity[DS/OL]. 2026[2026-12-11]. <a href="https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[5]</code> OpenRouter. State of AI Report 2026[R/OL]. 2026-12[2026-12-11]. <a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[6]</code> McKinsey &amp; Company. The State of AI in 2026: On the Road to ROI[R/OL]. 2026[2026-12-11]. <a href="https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf" target="_blank" rel="noopener noreferrer">原始 PDF</a>.</li>
+<li><code>[7]</code> Patronus AI. The Ecosystem of Reinforcement Learning (RL) Environment Companies[R/OL]. 2026[2026-12-11]. <a href="https://www.patronus.ai/resources/rl-environment-companies" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[8]</code> Counterpoint Research. AI-Advanced PCs to Surpass Half of Global Shipments in 2026[R/OL]. 2026[2026-12-11]. <a href="https://counterpointresearch.com/en/reports/ai-advanced-pcs-to-surpass-half-of-global-shipments-in-2026" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[9]</code> TechTarget. Humanoid Robot Shipments Top 38,000 With Service Driving Growth[N/OL]. 2026[2026-12-11]. <a href="https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+</ul></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    mermaid.initialize({ startOnLoad: true, theme: isDark ? "dark" : "default", securityLevel: "loose" });
+  </script>
+  
+</body>
+</html>

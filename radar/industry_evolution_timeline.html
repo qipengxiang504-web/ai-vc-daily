@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AI 产业生态近 3 年时序演进总图（2024–2026 | v1.0） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../index.html">今日日报</a>
+        <a class="nav-link " href="../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../funding.html">融资台账</a>
+        <a class="nav-link " href="../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="ai-3-20242026-v10">AI 产业生态近 3 年时序演进总图（2024–2026 | v1.0）</h1>
+<blockquote>
+<p><strong>唯一维护者</strong>：<code>01_agents/00_orchestrator_chief.md</code>（首席投研总控）<br />
+<strong>状态</strong>：<code>v1.0</code>（2026-12-11 基于 Phase 0 全部 73 份权威文献 + AI Core / AI4S / AI4SS 三大主赛道演进全景图正式签发）<br />
+<strong>配套详图</strong>：<a href="../radar/00_AI行业全局产业链与时序演进研究报告.html">全局研究报告</a> ｜ <a href="../radar/baselines/ai_core/00_AI_Core_时序演进与子赛道全景.html">AI Core 演进图</a> ｜ <a href="../radar/baselines/ai4s/00_AI4S_时序演进与子赛道全景.html">AI4S 演进图</a> ｜ <a href="../radar/baselines/ai4ss/00_AI4SS_时序演进与子赛道全景.html">AI4SS 演进图</a></p>
+</blockquote>
+<hr />
+<h2 id="ai-core-ai4s-ai4ss">一、跨赛道因果传导全景图（AI Core → AI4S / AI4SS 双向联动）</h2>
+<div class="mermaid-box"><div class="mermaid">flowchart LR
+    subgraph Y23[&quot;2022–2023 [历史起源锚点]&quot;]
+        C0[&quot;AI Core: GPT-4 预训练范式确立&lt;br/&gt;痛点: 算力荒/高推理价/仅单轮对话&quot;]
+        S0[&quot;AI4S: AlphaFold 2 &amp; GNoME&lt;br/&gt;痛点: 仅静态预测/无湿实验闭环&quot;]
+        SS0[&quot;AI4SS: Stanford AI小镇 &amp; 合同助手&lt;br/&gt;痛点: 演示玩具/无校准与验证&quot;]
+    end
+
+    subgraph Y24[&quot;2024 降本扩散与跨模态突破&quot;]
+        C1[&quot;推理成本18个月暴跌280x + 万卡集群扩张&lt;br/&gt;暴露瓶颈: 公开文本数据墙 + CoWoS/HBM卡点&quot;]
+        S1[&quot;AlphaFold 3登Nature获诺奖 + GenCast超ECMWF&lt;br/&gt;暴露瓶颈: 算得出不等于做得出来(合成/临床)&quot;]
+        SS1[&quot;Stanford 85%个体模拟保真度 + NHB四角色框架&lt;br/&gt;暴露瓶颈: 通用LLM存在WEIRD偏差与方差压缩&quot;]
+    end
+
+    subgraph Y25[&quot;2025 推理跃迁、开源平权与强监管落地&quot;]
+        C2[&quot;Test-time推理 + 中国开源追平(DeepSeek/Qwen)&lt;br/&gt;Opus 4.5触发长程Agent; 1.6T光互联/液冷提速&lt;br/&gt;政策: 美废EO14110; 中发国发11号文与标识办法&quot;]
+        S2[&quot;MatterGen逆向生成材料 + MNC大额BD合作&lt;br/&gt;自动湿实验室兴起 + 核聚变RL磁控实测&quot;]
+        SS2[&quot;Aaru 10亿美元估值破圈 + MASS经济冲击仿真&lt;br/&gt;欧盟AI法案/中国GB 45438催生法务与治理刚需&quot;]
+    end
+
+    subgraph Y26[&quot;2026 Agent工业化与全链条物理/商业大考&quot;]
+        C3[&quot;Agent占全网Token 79-80% | 企业部署1,768亿(1.7x研发)&lt;br/&gt;四大云厂CapEx 7,200-7,600亿 | 单园区破1GW | AI PC 59%&lt;br/&gt;人形机器人出货3.8万台(中国85-95%) | 153亿专家数据与RL沙箱&lt;br/&gt;政策: 2026.11 BIS远程算力封堵; 中国高质量发展数据集+词元券&quot;]
+        S3[&quot;Isomorphic推IsoDDE连拿21亿+50亿美元融资&lt;br/&gt;自动实验室经历顶刊现实审计; PDE代理切入工业CAE&quot;]
+        SS3[&quot;美企法律AI达18亿(+2.8x) Harvey/Legora开启并购&lt;br/&gt;合成用户进入真统计校准洗牌; 强制水印驱动溯源刚需&quot;]
+    end
+
+    C0 --&gt; C1 --&gt; C2 --&gt; C3
+    S0 --&gt; S1 --&gt; S2 --&gt; S3
+    SS0 --&gt; SS1 --&gt; SS2 --&gt; SS3
+
+    C1 -. 算力降本与扩散架构外溢 .-&gt; S1 &amp; SS1
+    C2 -. 推理模型与多智能体框架外溢 .-&gt; S2 &amp; SS2
+    C3 -. 开源低价Token+RL沙箱赋能 .-&gt; S3 &amp; SS3
+    S3 -. 能源/核电/材料创新反向缓解电力与散热墙 .-&gt; C3
+    SS3 -. 合规治理/内容水印护航企业Agent规模部署 .-&gt; C3</div></div>
+
+<hr />
+<h2 id="2024-2026">二、分年度产业演进与瓶颈转移总表（2024 → 2026）</h2>
+<h3 id="20222023">起源前史锚点（2022–2023，仅作因果原点参照）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主赛道</th>
+<th>标志性起源事件（<code>[历史起源锚点]</code>）</th>
+<th>解决的核心旧问题</th>
+<th>遗留的下一代瓶颈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AI Core</strong></td>
+<td>GPT-3.5/4 确立预训练缩放定律（企业部署仅 17 亿美元）</td>
+<td>实现跨任务通用语言理解与代码生成</td>
+<td>推理昂贵（~20 美元/M Token）、幻觉重、仅限人机单轮问答</td>
+</tr>
+<tr>
+<td><strong>AI4S</strong></td>
+<td>AlphaFold 2 开源；DeepMind GNoME 发布 220 万晶体预测</td>
+<td>攻克单蛋白结构预测与静态材料初筛</td>
+<td>无法跨分子复合物主动生成设计；干湿实验严重脱节</td>
+</tr>
+<tr>
+<td><strong>AI4SS</strong></td>
+<td>Stanford Generative Agents（25 人 AI 小镇）；早期法律 Copilot</td>
+<td>首次演示语言原生社会交互与长文本起草</td>
+<td>规模极小无校准、法律幻觉严重、无法进入生产决策流</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2024">2024 年：降本扩散、硬件扩产与学科跨界奠基</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主赛道</th>
+<th>当年核心演进与催生的新子赛道</th>
+<th>解决了什么问题（Problem Solved）</th>
+<th>新暴露出的瓶颈（催生 2025 赛道）</th>
+<th>核心权威出处</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AI Core</strong></td>
+<td>等效推理成本 18 个月暴跌 <strong>280x+</strong>；四大云厂 CapEx 升至 ~3,600 亿；大基金三期 3,440 亿成立；全球 AI VC 1,140 亿（占 34%）</td>
+<td>打破推理成本禁区；缓解初期单卡极度短缺</td>
+<td>公开互联网文本逼近“数据墙”；CoWoS/HBM 封装内存墙显现；企业困在 POC 试点</td>
+<td>Stanford HAI 2025、Menlo 2026、Crunchbase、央行/证券时报</td>
+</tr>
+<tr>
+<td><strong>AI4S</strong></td>
+<td><strong>AlphaFold 3</strong> 登 <em>Nature</em> 并获诺贝尔化学奖；<strong>GenCast</strong> 扩散集合气象超越 ECMWF；Isomorphic 签礼来/诺华大额 BD</td>
+<td>实现蛋白-DNA/RNA-配体全原子建模与概率极端气象预报</td>
+<td>AF3 闭源化；干实验预测海量涌现导致湿实验合成验证严重滞后</td>
+<td>Isomorphic Labs、DeepMind、arXiv</td>
+</tr>
+<tr>
+<td><strong>AI4SS</strong></td>
+<td>斯坦福深度访谈驱动个体模拟达 <strong>85%</strong> 复测保真度；<em>Nature Human Behaviour</em> 确立四角色框架</td>
+<td>突破泛化角色脸谱化，奠定硅基样本学术基础</td>
+<td>通用 LLM 暴露 WEIRD 文化偏差与方差压缩，商业信任尚未建立</td>
+<td>Stanford HAI 2025、Stanford News</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2025">2025 年：推理范式跃迁、开源平权与政策分叉</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主赛道</th>
+<th>当年核心演进与催生的新子赛道</th>
+<th>解决了什么问题（Problem Solved）</th>
+<th>新暴露出的瓶颈（催生 2026 赛道）</th>
+<th>核心权威出处</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AI Core</strong></td>
+<td>Test-time 推理模型兴起；DeepSeek/Qwen 引领中国开源追平前沿；11 月 <strong>Opus 4.5</strong> 触发长程 Agent 拐点；全球 AI VC 2,020–2,439 亿首破 50%；美废 EO 14110、中发国发〔2025〕11 号与标识办法</td>
+<td>突破预训练收益递减，让模型具备自我纠错与多步执行能力</td>
+<td>集群迈向十万卡引爆<strong>铜缆互联墙与北美电网并网墙</strong>；传统软件基建无法承载 Agent 并发；静态标注无法训练多步 Agent</td>
+<td>Menlo 2026、Air Street 2025、PitchBook、国务院、网信办</td>
+</tr>
+<tr>
+<td><strong>AI4S</strong></td>
+<td>微软 <strong>MatterGen</strong> 开启生成式材料逆向设计；自动化湿实验室（A-Lab/晶泰等）与核聚变 AI 实时磁控落地</td>
+<td>从“静态库筛候选”跨入“按属性定向生成 + 物理执行闭环”</td>
+<td>复杂材料可合成性低、自动化硬件造价高且通用性差</td>
+<td>Microsoft Research、arXiv、EurekAlert</td>
+</tr>
+<tr>
+<td><strong>AI4SS</strong></td>
+<td><strong>Aaru A 轮冲刺 10 亿美元估值</strong>、Qualtrics 入局合成样本；MASS 复现最低工资冲击；欧盟 AI 法案与中国 GB 45438-2025 落地</td>
+<td>证明社科仿真与强监管合规能撬动大额商业付费与资本</td>
+<td>套壳合成调研遭学界猛烈质疑；跨法域监管碎片化倒逼自动化治理栈</td>
+<td>TechCrunch、OpenReview、PwC 中国、Dilendorf</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2026-agent">2026 年（当下）：Agent 工业化、物理多米诺极限与全面大考</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>日期/季度</th>
+<th>里程碑事件</th>
+<th>归属赛道 (<code>track_id</code>)</th>
+<th>打破了哪项既有瓶颈</th>
+<th>引发的跨赛道连锁反应</th>
+<th>一手出处</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2026-02</code></td>
+<td><strong>自主 Agent Token 流量首次反超人类</strong>（年底占 OpenRouter 79%–80%）</td>
+<td><code>ai_core.agents_workflows</code></td>
+<td>打破“软件收入绑定人头席位”的天花板</td>
+<td>引爆代码沙箱（11%→40%）、独立推理云（破 10 亿 ARR）与 1,768 亿美元企业部署</td>
+<td>Menlo 2026 / OpenRouter 2026</td>
+</tr>
+<tr>
+<td><code>2026-Q1</code></td>
+<td>全球 AI VC 单季达 <strong>2,555 亿美元</strong>（占全球 80%，三强吸走 67%）</td>
+<td><code>ai_core.foundation_models</code></td>
+<td>确立超百亿美元基座资本壁垒</td>
+<td>倒逼财务型 VC 全面转向 Agent 应用、新型 Infra、AI4S 与 AI4SS</td>
+<td>PitchBook / Crunchbase 2026</td>
+</tr>
+<tr>
+<td><code>2026-06</code></td>
+<td>国家数据局推行业高质量数据集方案 + 地方亿元级“算力券/词元券”</td>
+<td><code>ai_core.data_security_eval</code></td>
+<td>缓解中小企业与垂直场景语料/推理成本门槛</td>
+<td>加速国内垂直 Agent、具身数据与工业 AI4S 落地</td>
+<td>国家数据局 / 证券时报</td>
+</tr>
+<tr>
+<td><code>2026-Q2–Q3</code></td>
+<td><strong>Isomorphic Labs 推 IsoDDE 连拿 21 亿 B 轮与 50 亿 C 轮</strong>；全球人形机器人前三季出货破 <strong>3.8 万台</strong>（中国占 85–95%）；<strong>AI PC 占 59%</strong> 却遭云端 DRAM 虹吸</td>
+<td><code>ai4s.bio_pharma</code>, <code>ai_core.edge_embodied</code></td>
+<td>药物设计步入百亿美元重装临床期；人形本体跨过万台量产关</td>
+<td>算力存储短缺反向挤压中低端消费电子；AI4S 倒逼自动湿实验硬件补课</td>
+<td>BioXconomy / TechTarget / IDC / Counterpoint</td>
+</tr>
+<tr>
+<td><code>2026-11</code></td>
+<td><strong>NVIDIA Q3 FY27 单季数据中心 1,076 亿美元（Rubin 首发）</strong>；四大云厂 CapEx 指引 <strong>7,200–7,600 亿</strong>；<strong>BIS 正式废止扩散规则并上线远程算力+五国转运管制</strong>；Menlo 披露企业部署/研发达 <strong>1.7:1</strong> 且中国占全球开源支出 <strong>89%</strong></td>
+<td><code>ai_core.compute_chips</code>, 政策与全局</td>
+<td>封堵海外租卡套利路径；印证企业级商业化真实起量</td>
+<td>全面加速中国国产算力软件栈自研与全球开源“新丝绸之路”扩散；引发 77% CFO Agent 成本管控与合规治理新刚需</td>
+<td>NVIDIA IR / Federal Register / Menlo 2026 / CFO.com</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_1">三、维护规则</h2>
+<p>后续运行 <code>wf_01</code> 日报与 <code>wf_03</code> 月度复盘时，凡被总控定性为 <code>PARADIGM_RESET</code> 或满足阶段跃迁门禁的重大事件，将按月追加至「实时演进日志」，持续保持本体系的立体时序认知。</p></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    mermaid.initialize({ startOnLoad: true, theme: isDark ? "dark" : "default", securityLevel: "loose" });
+  </script>
+  
+</body>
+</html>

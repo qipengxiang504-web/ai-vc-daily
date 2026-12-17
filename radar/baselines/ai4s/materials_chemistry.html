@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>赛道基准画像：新材料与计算化学（`ai4s.materials_chemistry`） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../../../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../../../index.html">今日日报</a>
+        <a class="nav-link " href="../../../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../../../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../../../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../../../funding.html">融资台账</a>
+        <a class="nav-link " href="../../../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="ai4smaterials_chemistry">赛道基准画像：新材料与计算化学（<code>ai4s.materials_chemistry</code>）</h1>
+<ul>
+<li><strong>所属主赛道</strong>：<code>AI4S</code></li>
+<li><strong>当前成熟度定性</strong>：<span class="badge badge-future">未来热点</span>（生成式材料逆向设计算法已跨过里程碑，但<strong>可合成性筛选、中试放大与下游工业验证周期</strong>仍决定其处于 18–36 个月前沿布局期）</li>
+<li><strong>建档日期 / 最近校准日期</strong>：<code>2026-12-11</code></li>
+<li><strong>核心依据研报</strong>：Google DeepMind <em>GNoME</em>、Microsoft Research <em>MatterGen</em> (2025)、arXiv &amp; EurekAlert 2026 自动合成审计文献</li>
+</ul>
+<hr />
+<h2 id="_1">一、时序起源与演进脉络</h2>
+<h3 id="11">1.1 起源与触发条件</h3>
+<ul>
+<li><strong>上游触发</strong>：传统新材料研发高度依赖“爱迪生式试错”与昂贵的量子力学第一性原理计算（DFT），从发现到商用往往耗时 10–20 年；图神经网络（GNN）与三维等变扩散模型兴起，首次让原子级晶体与分子的快速预测与按需生成成为可能。</li>
+<li><strong>解决的核心旧问题</strong>：将“在海量已知晶体库里盲搜”升级为<strong>“给定目标物理/电化学/力学属性，直接逆向生成全新的稳定候选材料”</strong>。</li>
+</ul>
+<h3 id="12-3-2024-2026">1.2 近 3 年代际演进与瓶颈转移（2024 → 2026）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年份</th>
+<th>当年主流范式与里程碑事件</th>
+<th>解决的关键瓶颈</th>
+<th>暴露出的下一代新瓶颈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2023–2024</code></td>
+<td>DeepMind <strong>GNoME</strong> 用图神经网络预测 220 万种新晶体（38 万热力学稳定候选），将人类已知稳定无机晶体池扩容近十倍</td>
+<td>极大压缩材料热力学稳定性初筛时间</td>
+<td>仅是“大海捞针式预测筛选”，大量稳定晶体实际<strong>极难合成或缺乏目标工业性能</strong></td>
+</tr>
+<tr>
+<td><code>2025</code></td>
+<td>微软研究院 <strong>MatterGen</strong> 开启<strong>生成式材料逆向设计</strong>范式，直接按目标化学、力学、电磁或磁学约束生成新晶体</td>
+<td>打破静态库上限，首次实现“命题作文式”定向材料创造</td>
+<td>计算生成的结构仍缺乏可靠的合成路径规划（Synthesis Recipe）与实验验证闭环</td>
+</tr>
+<tr>
+<td><code>2026（当下）</code></td>
+<td>聚焦高商业痛点场景（固态电池电解质、半导体光刻/封装/散热材料、低碳催化）+ 与 <code>autonomous_lab</code> 深度耦合；2026 学界对计算材料可合成性展开严格复核审计</td>
+<td>从发论文转向绑定具体工业性能指标（如离子电导率、热导率）</td>
+<td><strong>“可合成性（Synthesizability）”与“中试放大良率”</strong>成为商业化最大卡点</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="13">1.3 跨赛道生态因果位置</h3>
+<ul>
+<li><strong>上游依赖</strong>：高精度量子化学数据集、通用原子间势函数（Machine Learning Force Fields）、<code>ai4s.autonomous_lab</code> 合成验证。</li>
+<li><strong>下游赋能</strong>：直接反哺 <code>ai_core.compute_chips</code>（半导体封装/散热/先进材料）、新能源电池与化工催化产业。</li>
+</ul>
+<hr />
+<h2 id="_2">二、市场容量与需求驱动</h2>
+<ul>
+<li><strong>高价值切口</strong>：材料本身是万亿美元级基础产业，但 AI 材料创业切忌泛化，当前真实付费预算最集中在<strong>高毛利、强迭代诉求的三大下游</strong>：① <strong>新能源电池</strong>（固态电解质、高镍/硅碳添加剂）；② <strong>半导体与 AI 硬件材料</strong>（低介电基板、液冷导热材料、光刻胶）；③ <strong>特种化工与碳捕集催化剂</strong>。</li>
+</ul>
+<hr />
+<h2 id="_3">三、技术路线对比与当前核心瓶颈</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>技术路线</th>
+<th>代表工作</th>
+<th>优势</th>
+<th>核心瓶颈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>通用机器学习力场（MLFF）</strong></td>
+<td>MACE / MatterSim / DPA（深势科技等）</td>
+<td>以接近 DFT 的量子精度实现数万倍分子动力学加速</td>
+<td>极端温压、界面缺陷与长时尺度演化精度仍待提升</td>
+</tr>
+<tr>
+<td><strong>生成式逆向材料设计</strong></td>
+<td>Microsoft MatterGen / 扩散晶体模型</td>
+<td>按目标性能条件直接生成全新结构</td>
+<td>生成结构往往忽略工艺成本、稀缺元素限制与实际合成路线</td>
+</tr>
+<tr>
+<td><strong>生成模型 + 合成路径规划 + 自动实验室闭环</strong></td>
+<td>干湿一体材料平台</td>
+<td>同步输出“分子结构 + 配方工艺”并实测迭代</td>
+<td>硬件投入重、不同材料体系（无机烧结 vs 有机合成）实验设备难以通用</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_4">四、产业链生态位与巨头挤压评估</h2>
+<ul>
+<li><strong>商业化避坑指南</strong>：传统化工/材料巨头极少为纯计算软件支付高额年费；独立创业公司唯有走<strong>“AI 设计 + 掌握核心专利配方 + 代工/中试交付高毛利特种材料样品”</strong>或<strong>“绑定头部电池/半导体大厂的联合研发+量产分成”</strong>，才能避免沦为低估值外包软件商。</li>
+</ul>
+<hr />
+<h2 id="ue">五、商业模式与单位经济（UE）</h2>
+<ul>
+<li>① 联合研发服务费 + 专利授权/量产吨位分成；② 自持关键特种配方（如新型电解液添加剂/导热界面材料），通过轻资产委外代工直接卖高毛利材料产品。</li>
+</ul>
+<hr />
+<h2 id="_5">六、中美核心玩家进展差异矩阵</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>玩家</th>
+<th>地域</th>
+<th>切入定位</th>
+<th>进展特点</th>
+<th>优势 vs 隐忧</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google DeepMind / Microsoft Research / Orbital Materials / CuspAI</strong></td>
+<td>US/EU</td>
+<td>底层材料大模型、碳捕集与数据中心冷却/半导体材料</td>
+<td>底层算法范式引领全球，直接瞄准 AI 算力冷却与气候材料大客户</td>
+<td>原创模型壁垒极高 vs 制造中试与化工供应链落地周期较长</td>
+</tr>
+<tr>
+<td><strong>深势科技（DP Tech）/ 晶泰材料板块 / 国内电池与半导体 AI 材料初创</strong></td>
+<td>CN</td>
+<td>通用原子力场（DeePMD）+ 电池/医药/半导体微尺度仿真与干湿结合</td>
+<td>紧贴全球最大的中国锂电、光伏与化工制造集群，试错与中试放大速度远超海外</td>
+<td>产业场景极其密集、化工中试供应链全球领先 vs 需防范国内低价竞争、强化全球核心专利布局</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="delta-anchors">七、既有核心假设与日报比对锚点（Delta Anchors）</h2>
+<ol>
+<li><strong>假设 H1（从论文走向中试量产）</strong>：仅关注计算发现的新晶体不足以推动赛道升级；一旦出现由 AI 逆向设计的固态电解质或半导体材料通过宁德时代/台积电/巴斯夫等巨头中试认证并签下量产采购单，标志赛道迈向 <span class="badge badge-viable">近期可行</span>。</li>
+<li><strong>假设 H2（合成路线预测破局）</strong>：若 AI 逆合成与工艺条件预测模型能显著降低“算得出却做不出”的比例（如自动合成一次成功率突破 70%+），将成倍释放商业转化效率。</li>
+<li><strong>假设 H3（服务 AI 算力本身的材料需求）</strong>：追踪 AI 设计的芯片散热、低损耗基板与液冷介质材料，这类方向下游需求最急迫、验证周期相对最短。</li>
+</ol></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>赛道成熟度雷达矩阵（Track Maturity Matrix | v1.0） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../index.html">今日日报</a>
+        <a class="nav-link " href="../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../funding.html">融资台账</a>
+        <a class="nav-link " href="../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="track-maturity-matrix-v10">赛道成熟度雷达矩阵（Track Maturity Matrix | v1.0）</h1>
+<blockquote>
+<p><strong>唯一维护者</strong>：<code>01_agents/00_orchestrator_chief.md</code>（首席投研总控）<br />
+<strong>判定标准</strong>：严格遵循 <code>00_rules_and_specs/04_maturity_radar_rules.md</code><br />
+<strong>状态编码</strong>：<span class="badge badge-future">未来热点</span>（未来热点：18–36 个月+）｜ <span class="badge badge-viable">近期可行</span>（近期可行：6–18 个月核心出手区）｜ <span class="badge badge-red">红海</span>（红海：存量博弈/寡头固化）<br />
+<strong>签发状态</strong>：<code>v1.0-signed</code>（2026-12-11 经人工正式确认签发，已解锁 <code>wf_01</code> 每日创投日报流水线运行）</p>
+</blockquote>
+<hr />
+<h2 id="18-2026-12">一、18 个核心子赛道当前成熟度总表（2026-12）</h2>
+<h3 id="1-ai-core-8">1. AI Core（核心技术与基础架构 · 8 子赛道）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><code>track_id</code></th>
+<th>子赛道中文名</th>
+<th>当前成熟度</th>
+<th>近期动态指向</th>
+<th>一句话定级核心依据（一手证据锚点）</th>
+<th>Baseline 档案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ai_core.foundation_models</code></td>
+<td>基础模型与推理范式</td>
+<td><strong><span class="badge badge-red">红海</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>双寡头占企业 API 86%、三笔融资吸走 Q1 67% 资金，中国开源占开源支出 89%；通用基座对财务 VC 已彻底关闭</td>
+<td><a href="../radar/baselines/ai_core/foundation_models.html">foundation_models.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.compute_chips</code></td>
+<td>算力芯片与互联硬件</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>通用 GPU 红海，但四大云厂 7,200–7,600 亿 CapEx 与 BIS 新规强力催熟 <strong>1.6T/CPO 光互联、定制 ASIC、液冷供电与国产替代</strong></td>
+<td><a href="../radar/baselines/ai_core/compute_chips.html">compute_chips.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.ai_infra_runtime</code></td>
+<td>AI 系统软件与推理引擎</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>ACCELERATE_UPGRADE</code></td>
+<td>Agent 占 80% Token 叠加开源暴增 22.5x，独立推理云破 10 亿 ARR、代码沙箱普及率 11%→40%，AI 原生占 Infra 90%</td>
+<td><a href="../radar/baselines/ai_core/ai_infra_runtime.html">ai_infra_runtime.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.agents_workflows</code></td>
+<td>Agent 与自主工作流</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>ACCELERATE_UPGRADE</code></td>
+<td>2026.02 Agent 流量反超人类，74% 构建者采用、40% 大企业规模化，正处一级市场最核心出手主航道</td>
+<td><a href="../radar/baselines/ai_core/agents_workflows.html">agents_workflows.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.enterprise_apps</code></td>
+<td>垂直生产力与企业应用</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>美企应用支出飙至 773 亿（编程 340 亿），AI 原生占 77%，但仅 37% 见 EBIT 改善；浅套壳红海、有验证闭环的垂直应用正爆发</td>
+<td><a href="../radar/baselines/ai_core/enterprise_apps.html">enterprise_apps.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.data_security_eval</code></td>
+<td>数据工程、安全与对齐</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>ACCELERATE_UPGRADE</code></td>
+<td>低端标注红海，但专家数据（153 亿市场/Surge 破 10 亿）、RL 交互沙箱与 SB 53/GB 45438 合规治理进入刚性采购期</td>
+<td><a href="../radar/baselines/ai_core/data_security_eval.html">data_security_eval.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.multimodal_world</code></td>
+<td>多模态与世界模型</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>创意生图/视频已卷成红海，但面向具身仿真与工业孪生的<strong>物理世界模型与空间智能</strong>仍处 18–36 个月前沿突破窗口</td>
+<td><a href="../radar/baselines/ai_core/multimodal_world.html">multimodal_world.md</a></td>
+</tr>
+<tr>
+<td><code>ai_core.edge_embodied</code></td>
+<td>端侧 AI 与具身智能</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong></td>
+<td><code>ACCELERATE_UPGRADE</code></td>
+<td>AI PC（59%）、Meta 眼镜（80%+）与服务人形（3.8 万台）已放量，但通用工业具身操作大脑 VLA 与 AR 显示眼镜仍处早期攻关</td>
+<td><a href="../radar/baselines/ai_core/edge_embodied.html">edge_embodied.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-ai4sai-for-science-5">2. AI4S（AI for Science 自然科学 · 5 子赛道）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><code>track_id</code></th>
+<th>子赛道中文名</th>
+<th>当前成熟度</th>
+<th>近期动态指向</th>
+<th>一句话定级核心依据（一手证据锚点）</th>
+<th>Baseline 档案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ai4s.bio_pharma</code></td>
+<td>生命科学与 AI 制药</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>ACCELERATE_UPGRADE</code></td>
+<td>AF3 诺奖背书 + Isomorphic 50 亿美元 C 轮 + 礼来/诺华/强生数十亿 BD 落地，头部进入临床转化兑现期</td>
+<td><a href="../radar/baselines/ai4s/bio_pharma.html">bio_pharma.md</a></td>
+</tr>
+<tr>
+<td><code>ai4s.energy_climate</code></td>
+<td>能源、核聚变与气象</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>GenCast 气象与新能源/算力微网调度已商业落地；核聚变 AI 实时磁控属早期长线高壁垒前沿</td>
+<td><a href="../radar/baselines/ai4s/energy_climate.html">energy_climate.md</a></td>
+</tr>
+<tr>
+<td><code>ai4s.materials_chemistry</code></td>
+<td>新材料与计算化学</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>GNoME → MatterGen 实现逆向生成范式跃迁，但可合成性与中试量产验证周期决定其仍处 18–36 个月窗口</td>
+<td><a href="../radar/baselines/ai4s/materials_chemistry.html">materials_chemistry.md</a></td>
+</tr>
+<tr>
+<td><code>ai4s.physics_math_pde</code></td>
+<td>物理仿真、数学与工业 CAE</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>神经代理加速惊人且受《人工智能+制造》催化，但工业 OOD 泛化与安全认证导入周期较长</td>
+<td><a href="../radar/baselines/ai4s/physics_math_pde.html">physics_math_pde.md</a></td>
+</tr>
+<tr>
+<td><code>ai4s.autonomous_lab</code></td>
+<td>科研自动化与干湿闭环</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>破解干湿剪刀差的终极解法，但 2026 顶刊审计证实实验硬件可靠性与非标合成吞吐仍是刚性短板</td>
+<td><a href="../radar/baselines/ai4s/autonomous_lab.html">autonomous_lab.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-ai4ssai-for-social-science-5">3. AI4SS（AI for Social Science 社会科学 · 5 子赛道）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><code>track_id</code></th>
+<th>子赛道中文名</th>
+<th>当前成熟度</th>
+<th>近期动态指向</th>
+<th>一句话定级核心依据（一手证据锚点）</th>
+<th>Baseline 档案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ai4ss.law_policy_governance</code></td>
+<td>AI 法学、合规与公共治理</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>ACCELERATE_UPGRADE</code></td>
+<td>美企法律 AI 达 18 亿（+2.8x），Harvey/Legora 5.5 亿美元级融资并启动并购，EU AI Act/SB 53 倒逼合规治理刚需</td>
+<td><a href="../radar/baselines/ai4ss/law_policy_governance.html">law_policy_governance.md</a></td>
+</tr>
+<tr>
+<td><code>ai4ss.survey_consumer_psych</code></td>
+<td>社会调研、心理与合成用户</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>Aaru 10 亿美元估值、Qualtrics 入局验证大品牌商业付费，正从伪套壳向“真统计校准+AI 真人深访”洗牌收敛</td>
+<td><a href="../radar/baselines/ai4ss/survey_consumer_psych.html">survey_consumer_psych.md</a></td>
+</tr>
+<tr>
+<td><code>ai4ss.info_network_culture</code></td>
+<td>舆情演化、社会网络与人文计算</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>中国 GB 45438-2025 强制显隐式标识落地与金融防深伪 KYC 创造持续刚性 B 端采购需求</td>
+<td><a href="../radar/baselines/ai4ss/info_network_culture.html">info_network_culture.md</a></td>
+</tr>
+<tr>
+<td><code>ai4ss.social_simulation</code></td>
+<td>多智能体社会与市场仿真</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong></td>
+<td><code>ACCELERATE_UPGRADE</code></td>
+<td>斯坦福 85% 复测保真度与 MASS 政策仿真突破显著，但复杂宏观外推盲测标准与去 WEIRD 偏差仍待验证</td>
+<td><a href="../radar/baselines/ai4ss/social_simulation.html">social_simulation.md</a></td>
+</tr>
+<tr>
+<td><code>ai4ss.econ_causal_finance</code></td>
+<td>计算经济学与因果推断</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong></td>
+<td><code>REINFORCE</code></td>
+<td>巨头内部动态定价与金融量化已广泛应用，独立可复制的反事实经济决策平台仍处 18–36 个月成长期</td>
+<td><a href="../radar/baselines/ai4ss/econ_causal_finance.html">econ_causal_finance.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="v10">二、当前成熟度结构统计（v1.0 快照）</h2>
+<ul>
+<li><strong><span class="badge badge-viable">近期可行</span>（近期可行 · 核心出手区）</strong>：<strong>10 个</strong>子赛道（AI Core 5 / AI4S 2 / AI4SS 3）</li>
+<li><strong><span class="badge badge-future">未来热点</span>（未来热点 · 早期卡位区）</strong>：<strong>7 个</strong>子赛道（AI Core 2 / AI4S 3 / AI4SS 2）</li>
+<li><strong><span class="badge badge-red">红海</span>（红海 · 审慎规避常规新入局）</strong>：<strong>1 个</strong>子赛道（<code>ai_core.foundation_models</code>；注：其余赛道的浅层套壳细分已在各自 Baseline 内部标注局部红海警示）</li>
+</ul>
+<hr />
+<h2 id="migration-audit-log">三、阶段迁移变更日志（Migration Audit Log）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>变更日期</th>
+<th><code>track_id</code></th>
+<th>原阶段 → 新阶段</th>
+<th>满足门禁的触发证据链（含归档底稿路径）</th>
+<th>审定人（总控/人工）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2026-12-11</code></td>
+<td>全部 18 子赛道</td>
+<td>初始化</td>
+<td>框架创建，待 <code>wf_00</code> 冷启动定级</td>
+<td>初始化系统</td>
+</tr>
+<tr>
+<td><code>2026-12-11</code></td>
+<td>全部 18 子赛道</td>
+<td><code>PENDING_COLD_START</code> → <strong><code>v1.0</code> 正式签发</strong></td>
+<td>完成 73 份近 3 年权威文献精读、全局研究报告及全部 18 份时序型 Baseline 建档（<code>03_knowledge_base/baselines/</code>）</td>
+<td>首席投研总控 + <strong>人工确认签发</strong></td>
+</tr>
+</tbody>
+</table></div></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+</body>
+</html>

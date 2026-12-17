@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AI4SS（AI for Social Science）时序演进图与 5 大子赛道全景（2023–2026） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../../../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../../../index.html">今日日报</a>
+        <a class="nav-link " href="../../../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../../../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../../../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../../../funding.html">融资台账</a>
+        <a class="nav-link " href="../../../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="ai4ssai-for-social-science-5-20232026">AI4SS（AI for Social Science）时序演进图与 5 大子赛道全景（2023–2026）</h1>
+<blockquote>
+<p><strong>定位</strong>：AI4SS（社会科学）主赛道全景演进总图。揭示 AI 如何打破人类社会系统“无法做大规模对照实验、非结构化语义数据难量化、法规合规全靠高价人力”的三大根本局限，沿着<strong>「文本助手 → 硅基样本与合成用户 → 多智能体社会沙盘与全自动法律/治理工作流」</strong>演进，并明确区分<strong>商业真需求与方法论炒作边界</strong>。<br />
+<strong>引文规范</strong>：GB/T 7714-2015 顺序编码制，点击上角标直达原始网站。</p>
+</blockquote>
+<hr />
+<h2 id="ai4ss-5">一、AI4SS 5 大子赛道因果时序演进全景图</h2>
+<div class="mermaid-box"><div class="mermaid">flowchart TD
+    subgraph SS0[&quot;2023 起源层 [历史起源锚点]&quot;]
+        GA0[&quot;Stanford Generative Agents (AI小镇) + 法律/社科文本助手&lt;br/&gt;痛点: 传统社会调研贵且慢、政策与市场无法低成本做反事实实验&quot;]
+    end
+
+    subgraph SS1[&quot;2024 学术范式奠基与方法论确立&quot;]
+        NHB1[&quot;Nature Human Behaviour 确立 LLM 在社科的四大角色:&lt;br/&gt;被试(Subjects) / 助手 / 协作者 / 评估者&quot;]
+        ST1[&quot;Stanford 访谈驱动个体模拟实现 85% 人类复测保真度&lt;br/&gt;(Park et al.); 法律AI(Harvey)从起草进入合同审查&quot;]
+        ECON1[&quot;计算经济学将 LLM 非结构化语料融入因果推断与反事实评估&quot;]
+    end
+
+    subgraph SS2[&quot;2025 商业化破圈与方法论批判并行&quot;]
+        SIM2[&quot;social_simulation &amp; survey_consumer_psych 资本爆发:&lt;br/&gt;Aaru A轮飙至10亿美元估值; Qualtrics推出合成受访者; MASS框架复现政策冲击&quot;]
+        CRIT2[&quot;PNAS/Stanford 发出严格方法论警示:&lt;br/&gt;WEIRD文化偏差、群体方差压缩、提示词漂移与因果外推边界&quot;]
+        LAW2[&quot;全球强监管落地: 欧盟AI法案 / 中国GB 45438-2025内容标识办法施行&lt;br/&gt;→ 催生法务自动化与企业AI合规治理刚需&quot;]
+    end
+
+    subgraph SS3[&quot;2026 商业分化与工业级验证深水区&quot;]
+        LAW3[&quot;law_policy_governance 率先规模变现:&lt;br/&gt;美企法律AI达18亿美元(+2.8x), Harvey/Legora 5.5亿美元级融资并启动并购整合;&lt;br/&gt;Credo AI 等治理平台深度嵌入云/数据栈&quot;]
+        SURV3[&quot;合成用户市场加速去伪存真:&lt;br/&gt;抛弃简单LLM套壳, 要求与Pew/Gallup及真实交易数据做逐题统计校准&quot;]
+        INFO3[&quot;info_network_culture: 80%全网Token由Agent产生 + 强制内容水印&lt;br/&gt;→ 深伪检测、信息溯源与群体舆情演化监控成标配&quot;]
+    end
+
+    GA0 --&gt; NHB1 &amp; ST1 &amp; ECON1
+    ST1 --&gt; SIM2 --&gt; CRIT2 --&gt; SURV3
+    NHB1 --&gt; SIM2 &amp; LAW2
+    ECON1 --&gt; SIM2 &amp; SURV3
+    LAW2 --&gt; LAW3 &amp; INFO3</div></div>
+
+<hr />
+<h2 id="5-2026">二、5 大子赛道时序起源与 2026 成熟度坐标总表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>子赛道 (<code>track_id</code>)</th>
+<th>起源触发点与解决的核心问题</th>
+<th>2024 → 2025 → 2026 关键跃迁</th>
+<th>2026 年底成熟度定性</th>
+<th>详细 Baseline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ai4ss.law_policy_governance</code></td>
+<td>破解跨法域合规人力瓶颈与复杂司法/尽调长文本推理</td>
+<td>2024 合同起草助手 → 2025 欧盟 AI 法案/中国标识办法催化 → 2026 美企法律 AI 达 <strong>18 亿美元（+2.8x）</strong>，Harvey/Legora 演进为多智能体全流程并启动并购潮，Credo AI 占领治理层<sup><a href="https://menlovc.com/reports/" target="_blank" rel="noopener noreferrer" title="Menlo Ventures 2026">[1]</a>,<a href="https://lawyerd.net/blog/top-legal-tech-startups-2026/" target="_blank" rel="noopener noreferrer" title="Legal Tech 2026">[2]</a>,<a href="https://dilendorf.com/tech-ai-startup-lawyers-in-new-york/ai-governance-regulatory-compliance/" target="_blank" rel="noopener noreferrer" title="AI Governance Compliance">[3]</a></sup></td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（AI4SS 中商业化最成熟、客单价最高、一级市场最先跑通的主航道）</td>
+<td><a href="../../../radar/baselines/ai4ss/law_policy_governance.html">law_policy_governance.md</a></td>
+</tr>
+<tr>
+<td><code>ai4ss.survey_consumer_psych</code></td>
+<td>解决传统消费调研/焦点小组样本贵、周期长、响应率暴跌难题</td>
+<td>2024 斯坦福 85% 个体保真度突破<sup><a href="https://hai.stanford.edu/policy/simulating-human-behavior-with-ai-agents" target="_blank" rel="noopener noreferrer" title="Stanford HAI 85%">[4]</a></sup> → 2025 Aaru 冲刺 10 亿美元估值、Qualtrics 入局<sup><a href="https://techcrunch.com/2025/12/05/ai-synthetic-research-startup-aaru-raised-a-series-a-at-a-1b-headline-valuation/" target="_blank" rel="noopener noreferrer" title="TechCrunch Aaru">[5]</a></sup> → 2026 进入“真统计校准 vs 伪套壳”洗牌期<sup><a href="https://news.stanford.edu/stories/2025/07/ai-social-science-research-simulated-human-subjects" target="_blank" rel="noopener noreferrer" title="Stanford News Bias">[6]</a></sup></td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（已产生清晰大品牌营销/概念测试付费，但须严防无校准套壳）</td>
+<td><a href="../../../radar/baselines/ai4ss/survey_consumer_psych.html">survey_consumer_psych.md</a></td>
+</tr>
+<tr>
+<td><code>ai4ss.social_simulation</code></td>
+<td>突破现实社会与宏观政策“不可反复做对照实验、试错成本天价”死结</td>
+<td>2024 群体沙盘原型 → 2025 MASS 复现最低工资等经典经济冲击<sup><a href="https://openreview.net/forum?id=emsnDnmtYP" target="_blank" rel="noopener noreferrer" title="OpenReview MASS">[7]</a></sup> → 2026 与商业市场预测、公共政策沙盘结合，但外推可信度仍存学界争议<sup><a href="https://hai.stanford.edu/assets/files/hai-policy-brief-simulating-human-behavior-with-ai-agents.pdf" target="_blank" rel="noopener noreferrer" title="Stanford HAI Policy Brief">[8]</a></sup></td>
+<td><strong><span class="badge badge-future">未来热点</span></strong>（高关注度早期前沿，商业化仍多借道市场研究与博弈推演）</td>
+<td><a href="../../../radar/baselines/ai4ss/social_simulation.html">social_simulation.md</a></td>
+</tr>
+<tr>
+<td><code>ai4ss.econ_causal_finance</code></td>
+<td>弥补传统计量经济学在高维非结构化文本与非线性博弈中的解释力短板</td>
+<td>2024 非结构化金融/宏经因子挖掘 → 2025–2026 因果机器学习 + 合成控制法 + 反事实 Agent 模拟切入企业定价弹性与供应链冲击测算</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong>（量化对冲基金与顶级企业内部已用，独立通用商业平台仍处成长期）</td>
+<td><a href="../../../radar/baselines/ai4ss/econ_causal_finance.html">econ_causal_finance.md</a></td>
+</tr>
+<tr>
+<td><code>ai4ss.info_network_culture</code></td>
+<td>应对海量 AIGC 与深度伪造冲击下的社会共识风险、内容溯源与传播治理</td>
+<td>2024 社交机器人/谣言检测 → 2025.09 中国强制国标 GB 45438-2025 显隐式标识施行<sup><a href="https://www.cac.gov.cn/2025-03/14/c_1743654685899683.htm" target="_blank" rel="noopener noreferrer" title="中央网信办">[9]</a>,<a href="https://www.pwccn.com/zh/tmt/method-identifying-synthetic-content-generated-ai-sep2025.pdf" target="_blank" rel="noopener noreferrer" title="普华永道中国">[10]</a></sup> → 2026 多模态内容溯源、品牌舆情防御与数字人文语料分析持续扩容</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（合规溯源水印与品牌/政企舆情风控已具备刚性付费）</td>
+<td><a href="../../../radar/baselines/ai4ss/info_network_culture.html">info_network_culture.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="gbt-7714-2015">参考文献（GB/T 7714-2015）</h2>
+<ul>
+<li><code>[1]</code> Menlo Ventures. 2026: The State of Enterprise AI[R/OL]. 2026-11-03[2026-12-11]. <a href="https://menlovc.com/reports/" target="_blank" rel="noopener noreferrer">官方报告</a>.</li>
+<li><code>[2]</code> Lawyerd. Top Legal Tech Startups &amp; M&amp;A Consolidation in 2026[R/OL]. 2026[2026-12-11]. <a href="https://lawyerd.net/blog/top-legal-tech-startups-2026/" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[3]</code> Dilendorf Law Firm. AI Governance &amp; Regulatory Compliance Frameworks (EU AI Act, NIST, ISO 42001)[R/OL]. 2026[2026-12-11]. <a href="https://dilendorf.com/tech-ai-startup-lawyers-in-new-york/ai-governance-regulatory-compliance/" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[4]</code> Stanford HAI. Simulating Human Behavior With AI Agents[EB/OL]. Stanford University, 2025[2026-12-11]. <a href="https://hai.stanford.edu/policy/simulating-human-behavior-with-ai-agents" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[5]</code> TechCrunch. AI Synthetic Research Startup Aaru Raised a Series A at a $1B Headline Valuation[N/OL]. 2025-12-05[2026-12-11]. <a href="https://techcrunch.com/2025/12/05/ai-synthetic-research-startup-aaru-raised-a-series-a-at-a-1b-headline-valuation/" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[6]</code> Stanford News. AI Social Science Research and the Limits of Simulated Human Subjects[EB/OL]. Stanford University, 2025-07[2026-12-11]. <a href="https://news.stanford.edu/stories/2025/07/ai-social-science-research-simulated-human-subjects" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[7]</code> OpenReview. Multi-Agent Social Simulation (MASS) Frameworks for Economic &amp; Policy Shocks[C/OL]. 2025[2026-12-11]. <a href="https://openreview.net/forum?id=emsnDnmtYP" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[8]</code> Stanford HAI. Policy Brief: Simulating Human Behavior With AI Agents[R/OL]. Stanford University, 2025[2026-12-11]. <a href="https://hai.stanford.edu/assets/files/hai-policy-brief-simulating-human-behavior-with-ai-agents.pdf" target="_blank" rel="noopener noreferrer">原始 PDF</a>.</li>
+<li><code>[9]</code> 国家互联网信息办公室等四部门. 人工智能生成合成内容标识办法[EB/OL]. 2025-03-14[2026-12-11]. <a href="https://www.cac.gov.cn/2025-03/14/c_1743654685899683.htm" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[10]</code> 普华永道中国（PwC China）. 《人工智能生成合成内容标识办法》及 GB 45438-2025 合规解读[R/OL]. 2025-09[2026-12-11]. <a href="https://www.pwccn.com/zh/tmt/method-identifying-synthetic-content-generated-ai-sep2025.pdf" target="_blank" rel="noopener noreferrer">原始 PDF</a>.</li>
+</ul></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    mermaid.initialize({ startOnLoad: true, theme: isDark ? "dark" : "default", securityLevel: "loose" });
+  </script>
+  
+</body>
+</html>

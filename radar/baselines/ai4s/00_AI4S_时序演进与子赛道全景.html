@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AI4S（AI for Science）时序演进图与 5 大子赛道全景（2023–2026） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../../../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../../../index.html">今日日报</a>
+        <a class="nav-link " href="../../../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../../../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../../../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../../../funding.html">融资台账</a>
+        <a class="nav-link " href="../../../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="ai4sai-for-science-5-20232026">AI4S（AI for Science）时序演进图与 5 大子赛道全景（2023–2026）</h1>
+<blockquote>
+<p><strong>定位</strong>：AI4S 主赛道全景演进总图。揭示自然科学 AI 如何从“单点干实验结构预测”演进为“多分子/多物理场生成式逆向设计 + 干湿闭环自动化实验”，并标明 2026 年底的一级市场商业化成熟度坐标。<br />
+<strong>引文规范</strong>：GB/T 7714-2015 顺序编码制，点击上角标直达原始网站。</p>
+</blockquote>
+<hr />
+<h2 id="ai4s-5">一、AI4S 5 大子赛道因果时序演进全景图</h2>
+<div class="mermaid-box"><div class="mermaid">flowchart TD
+    subgraph S0[&quot;2021-2023 起源层 [历史起源锚点]&quot;]
+        AF2[&quot;AlphaFold 2 单蛋白结构预测 + GNoME 晶体发现&lt;br/&gt;痛点: 仅做静态预测/筛选，无法生成新分子，且干湿实验严重脱节&quot;]
+    end
+
+    subgraph S1[&quot;2024 诺奖认证与跨模态预测跃迁&quot;]
+        AF3[&quot;bio_pharma: AlphaFold 3 登上 Nature (2024.05)&lt;br/&gt;扩展至蛋白+DNA/RNA/小分子全复合物; 获2024诺贝尔化学奖&quot;]
+        W1[&quot;energy_climate: GraphCast→GenCast 扩散概率气象模型&lt;br/&gt;生成50+集合预报，热带气旋预测超越传统数值金标 ECMWF&quot;]
+        M1[&quot;materials_chemistry: 从静态数据库筛选转向生成式逆向设计&lt;br/&gt;(Microsoft MatterGen 酝酿落地)&quot;]
+    end
+
+    subgraph S2[&quot;2025 生成式设计与大药企 BD 验证&quot;]
+        BIO2[&quot;从预测转向主动药物生成 + MNC 数十亿美元级 BD 合作&lt;br/&gt;(Eli Lilly / Novartis / J&amp;J); Chai Discovery / Xaira 获大额融资&quot;]
+        MAT2[&quot;MatterGen 按目标物理/力学/电磁属性直接生成新材料&lt;br/&gt;核聚变 AI RL 等离子体实时控制验证(WEST/EPFL)&quot;]
+        LAB2[&quot;autonomous_lab: 干湿闭环自动实验室兴起&lt;br/&gt;(Berkeley A-Lab / Argonne RAPID / 晶泰科技自动化湿实验)&quot;]
+    end
+
+    subgraph S3[&quot;2026 超级资本重仓与湿实验现实校准&quot;]
+        BIO3[&quot;Isomorphic Labs 推出 IsoDDE (AlphaFold 4代)&lt;br/&gt;连拿21亿B轮与50亿美元C轮; 肿瘤/免疫管线逼近人体临床&quot;]
+        LAB3[&quot;2026 顶刊对自动实验室进行严格现实审计:&lt;br/&gt;硬件吞吐、合成可行性与湿实验转化率成决定胜负的最终卡点&quot;]
+        PDE3[&quot;physics_math_pde: 球面图神经网络与扩散PDE代理模型&lt;br/&gt;从气象/核聚变外溢至航空航天、半导体与汽车工业 CAE 加速&quot;]
+    end
+
+    AF2 --&gt; AF3 &amp; W1 &amp; M1
+    AF3 --&gt; BIO2 --&gt; BIO3
+    M1 --&gt; MAT2 --&gt; LAB2 --&gt; LAB3
+    W1 --&gt; PDE3
+    MAT2 --&gt; PDE3
+    BIO2 -. 迫切需要湿实验通量验证 .-&gt; LAB2</div></div>
+
+<hr />
+<h2 id="5-2026">二、5 大子赛道时序起源与 2026 成熟度坐标总表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>子赛道 (<code>track_id</code>)</th>
+<th>起源触发点与解决的核心问题</th>
+<th>2024 → 2025 → 2026 关键跃迁</th>
+<th>2026 年底成熟度定性</th>
+<th>详细 Baseline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ai4s.bio_pharma</code></td>
+<td>破解新药研发“十年十亿美元”双十定律与不可成药靶点难题</td>
+<td>2024 AF3 与诺奖<sup><a href="https://www.isomorphiclabs.com/articles/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules" target="_blank" rel="noopener noreferrer" title="Isomorphic Labs AF3">[1]</a></sup> → 2025 MNC 大额 BD 合作 → 2026 IsoDDE 亮相、Isomorphic 连拿 21 亿 B 轮与 <strong>50 亿美元 C 轮</strong><sup><a href="https://www.rdworldonline.com/alphabet-spinoff-isomorphic-labs-raises-2-1-billion-in-quest-to-solve-all-disease-with-ai-based-drug-discovery-tools/" target="_blank" rel="noopener noreferrer" title="R&D World 2026">[2]</a>,<a href="https://www.bioxconomy.com/investment/isomorphic-labs-lands-historic-5bn-series-c-for-ai-drug-discovery" target="_blank" rel="noopener noreferrer" title="BioXconomy 2026">[3]</a></sup></td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（头部平台已获巨额 BD 首付款与资本重仓，临床转化进入关键兑现窗口）</td>
+<td><a href="../../../radar/baselines/ai4s/bio_pharma.html">bio_pharma.md</a></td>
+</tr>
+<tr>
+<td><code>ai4s.materials_chemistry</code></td>
+<td>解决传统材料试错周期长达 10–20 年与 DFT 计算复杂度过高问题</td>
+<td>2024 GNoME 预测 220 万晶体<sup><a href="https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/" target="_blank" rel="noopener noreferrer" title="DeepMind GNoME">[4]</a></sup> → 2025 Microsoft MatterGen 开启按属性逆向生成<sup><a href="https://www.microsoft.com/en-us/research/blog/mattergen-a-new-paradigm-of-materials-design-with-generative-ai/" target="_blank" rel="noopener noreferrer" title="Microsoft MatterGen">[5]</a></sup> → 2026 聚焦固态电解质/半导体材料可合成性攻关</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong>（生成算法已跃迁，但从计算候选到中试量产验证仍处 18–36 个月突破期）</td>
+<td><a href="../../../radar/baselines/ai4s/materials_chemistry.html">materials_chemistry.md</a></td>
+</tr>
+<tr>
+<td><code>ai4s.energy_climate</code></td>
+<td>破解高精度数值气象算力墙、可控核聚变等离子体失稳与新能源电网波动</td>
+<td>2024 GraphCast/GenCast 超越传统数值天气预报金标 ECMWF<sup><a href="https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/" target="_blank" rel="noopener noreferrer" title="DeepMind GenCast">[6]</a>,<a href="https://arxiv.org/abs/2312.15796" target="_blank" rel="noopener noreferrer" title="arXiv GenCast">[7]</a></sup> → 2025–2026 AI 气象业务化部署 + WEST/EPFL 托卡马克实时磁约束控制落地</td>
+<td><strong><span class="badge badge-viable">近期可行</span></strong>（气象/新能源调度已商业落地；核聚变 AI 控制属早期高壁垒前沿）</td>
+<td><a href="../../../radar/baselines/ai4s/energy_climate.html">energy_climate.md</a></td>
+</tr>
+<tr>
+<td><code>ai4s.physics_math_pde</code></td>
+<td>替代耗时数天/数周的传统流体、力学与电磁 PDE 数值求解器</td>
+<td>2024–2025 神经算子与图 Transformer 求解器快速迭代 → 2026 与扩散代理模型融合切入航空航天、汽车风洞与芯片热/电磁仿真</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong>（精度泛化与工业级认证信任建立仍需 18–36 个月周期）</td>
+<td><a href="../../../radar/baselines/ai4s/physics_math_pde.html">physics_math_pde.md</a></td>
+</tr>
+<tr>
+<td><code>ai4s.autonomous_lab</code></td>
+<td>解决 AI4S 最大死结——“干实验算得极快、湿实验合成验证极慢”的脱节瓶颈</td>
+<td>2024–2025 Berkeley A-Lab / Argonne RAPID 展示自动合成闭环<sup><a href="https://arxiv.org/pdf/2402.05799" target="_blank" rel="noopener noreferrer" title="arXiv Self-Driving Labs">[8]</a></sup> → 2026 顶刊审计指出硬件与合成瓶颈仍是刚性约束<sup><a href="https://www.eurekalert.org/news-releases/1155365" target="_blank" rel="noopener noreferrer" title="EurekAlert SDL 2026">[9]</a></sup>，国内晶泰科技等推进自动化湿实验商业化订单</td>
+<td><strong><span class="badge badge-future">未来热点</span></strong>（处于从科研示范走向高通量商业化验证的关键早期）</td>
+<td><a href="../../../radar/baselines/ai4s/autonomous_lab.html">autonomous_lab.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="gbt-7714-2015">参考文献（GB/T 7714-2015）</h2>
+<ul>
+<li><code>[1]</code> Isomorphic Labs, Google DeepMind. AlphaFold 3 Predicts the Structure and Interactions of All of Life's Molecules[EB/OL]. 2024-05[2026-12-11]. <a href="https://www.isomorphiclabs.com/articles/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules" target="_blank" rel="noopener noreferrer">原始链接</a> ｜ <a href="https://www.isomorphiclabs.com/articles/rational-drug-design-with-alphafold-3" target="_blank" rel="noopener noreferrer">Rational Drug Design</a>.</li>
+<li><code>[2]</code> R&amp;D World. Alphabet Spinoff Isomorphic Labs Raises $2.1 Billion &amp; Scales IsoDDE Drug Design Engine[N/OL]. 2026[2026-12-11]. <a href="https://www.rdworldonline.com/alphabet-spinoff-isomorphic-labs-raises-2-1-billion-in-quest-to-solve-all-disease-with-ai-based-drug-discovery-tools/" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[3]</code> BioXconomy. Isomorphic Labs Lands Historic $5B Series C for AI Drug Discovery[N/OL]. 2026[2026-12-11]. <a href="https://www.bioxconomy.com/investment/isomorphic-labs-lands-historic-5bn-series-c-for-ai-drug-discovery" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[4]</code> Google DeepMind. Millions of New Materials Discovered With Deep Learning (GNoME)[EB/OL]. 2023/2024[2026-12-11]. <a href="https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[5]</code> Microsoft Research. MatterGen: A New Paradigm of Materials Design With Generative AI[EB/OL]. 2025[2026-12-11]. <a href="https://www.microsoft.com/en-us/research/blog/mattergen-a-new-paradigm-of-materials-design-with-generative-ai/" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[6]</code> Google DeepMind. GenCast Predicts Weather and the Risks of Extreme Conditions With SOTA Accuracy[EB/OL]. 2024-12[2026-12-11]. <a href="https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[7]</code> PRICE I, SANCHEZ-GONZALEZ A, ALET F, et al. Probabilistic Weather Forecasting With Machine Learning (GenCast)[J/OL]. arXiv:2312.15796 / Nature, 2024[2026-12-11]. <a href="https://arxiv.org/abs/2312.15796" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+<li><code>[8]</code> Self-Driving Laboratories for Autonomous Materials and Chemical Discovery[R/OL]. arXiv:2402.05799, 2024[2026-12-11]. <a href="https://arxiv.org/pdf/2402.05799" target="_blank" rel="noopener noreferrer">原始 PDF</a>.</li>
+<li><code>[9]</code> EurekAlert! / AAAS. Peer-Reviewed Assessment of Self-Driving Labs and Synthesis Bottlenecks[EB/OL]. 2026[2026-12-11]. <a href="https://www.eurekalert.org/news-releases/1155365" target="_blank" rel="noopener noreferrer">原始链接</a>.</li>
+</ul></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    mermaid.initialize({ startOnLoad: true, theme: isDark ? "dark" : "default", securityLevel: "loose" });
+  </script>
+  
+</body>
+</html>

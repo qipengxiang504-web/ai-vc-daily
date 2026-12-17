@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>赛道基准画像：Agent 与自主工作流（`ai_core.agents_workflows`） | AI 一级市场创投投研早报</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("ai_vc_theme");
+      if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="../../../index.html">
+          <span class="brand-dot"></span>
+          <span>AI 一级市场创投投研早报</span>
+        </a>
+        <div class="header-actions">
+          <span class="meta-pill">更新: 2026-12-17 10:26</span>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="切换明暗主题">🌓</button>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="主导航">
+        <a class="nav-link " href="../../../index.html">今日日报</a>
+        <a class="nav-link " href="../../../archive/daily.html">往期日报</a>
+        <a class="nav-link " href="../../../archive/weekly.html">周报与专题</a>
+        <a class="nav-link active" href="../../../radar/index.html">全局认知与演进</a>
+        <a class="nav-link " href="../../../funding.html">融资台账</a>
+        <a class="nav-link " href="../../../visuals.html">趋势词云</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card prose"><h1 id="agent-ai_coreagents_workflows">赛道基准画像：Agent 与自主工作流（<code>ai_core.agents_workflows</code>）</h1>
+<ul>
+<li><strong>所属主赛道</strong>：<code>AI Core</code></li>
+<li><strong>当前成熟度定性</strong>：<span class="badge badge-viable">近期可行</span>（2026 年一级市场最核心的商业化拐点与主出手窗口）</li>
+<li><strong>建档日期 / 最近校准日期</strong>：<code>2026-12-11</code></li>
+<li><strong>核心依据研报</strong>：Menlo Ventures 2026、OpenRouter State of AI 2026、McKinsey State of AI 2026、ICONIQ State of AI 2026</li>
+</ul>
+<hr />
+<h2 id="_1">一、时序起源与演进脉络</h2>
+<h3 id="11">1.1 起源与触发条件</h3>
+<ul>
+<li><strong>上游触发</strong>：2025 年底起基础模型具备长程规划、自我纠错与稳定工具调用能力（Menlo 明确指出 2025 年 11 月 Claude Opus 4.5 发布为历史拐点），叠加上下文协议（MCP 等）与代码沙箱基础设施成熟。</li>
+<li><strong>解决的核心旧问题</strong>：打破 2023–2024 年“人类一问一答、人工复制粘贴执行”的效率上限，让机器能够<strong>跨系统自主规划、调用工具、验证结果并长周期运行</strong>。</li>
+</ul>
+<h3 id="12-3-2024-2026">1.2 近 3 年代际演进与瓶颈转移（2024 → 2026）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年份</th>
+<th>当年主流范式与里程碑事件</th>
+<th>解决的关键瓶颈</th>
+<th>暴露出的下一代新瓶颈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2024</code></td>
+<td>固定流程编排（Workflow / RAG + 简单函数调用）</td>
+<td>连接外部知识库，缓解静态幻觉</td>
+<td>步骤写死、泛化差，遇到异常立刻中断，生产部署率低</td>
+</tr>
+<tr>
+<td><code>2025</code></td>
+<td>推理模型普及 + MCP 工具协议兴起；27% 初创部署 Agent；年底 Opus 4.5 突破长程任务执行</td>
+<td>单智能体能在代码库等结构化环境完成复杂多步任务</td>
+<td>缺少安全沙箱与评测基准，难以跨企业异构系统运行</td>
+</tr>
+<tr>
+<td><code>2026（当下）</code></td>
+<td><strong>2026 年 2 月 6 日 Agent Token 流量首次反超人类</strong>，年底占全网 Token <strong>79%–80%</strong>（单次请求均耗 8.62 万 Token）；74% 构建者采用 Agent，32% 采用多智能体协同；40% 大企业规模化部署</td>
+<td>真正实现“按工作量而非按人头”扩张软件边界，催生 340 亿美元 AI 编程等爆款市场</td>
+<td>① <strong>77% CFO 遭遇预算外 Agent 成本失控</strong>；② <strong>操作安全与权限治理滞后</strong>（防“做错事”）；③ 非编程场景缺乏隐性上下文与客观结果验证器</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="13">1.3 跨赛道生态因果位置</h3>
+<ul>
+<li><strong>上游依赖</strong>：<code>foundation_models</code>（前沿推理能力）、<code>ai_infra_runtime</code>（沙箱/瞬态数据库/检索）、<code>data_security_eval</code>（RL 环境与权限安全）。</li>
+<li><strong>下游赋能</strong>：直接重构 <code>enterprise_apps</code>（编程/客服/IT/销售/法务），并向 <code>ai4s.autonomous_lab</code>（科研智能体）和 <code>ai4ss.social_simulation</code>（多智能体社会仿真）外溢。</li>
+</ul>
+<hr />
+<h2 id="_2">二、市场容量与需求驱动</h2>
+<ul>
+<li><strong>渗透与增速</strong>：Menlo Ventures 2026 指出，Agent 爆发是 2026 年企业 AI 部署支出从 330 亿暴涨 5.4 倍至 <strong>1,768 亿美元</strong>的核心引擎——企业实际支出平均达去年 4.7 倍（超预算 2.5 倍）；大企业（营收 ≥10 亿美元）规模化 Agent 比例由 27% 跳升至 <strong>40%</strong>（McKinsey 2026）。</li>
+<li><strong>核心付费逻辑</strong>：从“给员工买辅助工具（IT 席位预算）”升级为“直接购买可验收的业务产出（业务/人力增量预算，55% 为净新增）”。</li>
+</ul>
+<hr />
+<h2 id="_3">三、技术路线对比与当前核心瓶颈</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>技术路线</th>
+<th>代表产品与机制</th>
+<th>核心优势</th>
+<th>当前短板</th>
+<th>收敛趋势</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>代码与工程类自主 Agent</strong></td>
+<td>Claude Code / Codex / Cursor / Cognition / Factory</td>
+<td>编译器+单元测试提供天然完美验证器，PMF 已彻底验证（340 亿美元市场）</td>
+<td>面临模型实验室第一方产品（占 70%）正面竞争</td>
+<td>独立玩家向全生命周期工程编排、代码审查与 SRE 纵深拓展</td>
+</tr>
+<tr>
+<td><strong>长周期业务目标 Agent（Horizon / Multi-Agent）</strong></td>
+<td>Sierra（Horizon）/ Decagon / Harvey / Legora</td>
+<td>可跨天数/周数追踪复杂业务目标（如贷款审批、客户工单闭环、尽职调查）</td>
+<td>需大量 FDE（前线部署工程师）沉淀企业隐性规则，毛利受交付人力影响</td>
+<td>成为垂直与水平企业级 Agent 的主流高价值形态</td>
+</tr>
+<tr>
+<td><strong>通用 GUI / Computer Use Agent</strong></td>
+<td>操作系统/浏览器级通用操控 Agent</td>
+<td>无需 API 即可操作传统老旧软件</td>
+<td>执行速度慢、界面变动脆弱、权限安全审计风险极高</td>
+<td>与 API/MCP 混合使用，优先在 RPA 替代与测试场景落地</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_4">四、产业链生态位与巨头挤压评估</h2>
+<ul>
+<li><strong>实验室下场边界</strong>：Anthropic（Claude Code）与 OpenAI（Codex）已拿走编程市场 70%（240 亿美元），但独立编程生态仍增长 2.9 倍至 101 亿美元；且在需要深度连接碎片化企业系统、沉淀组织隐性流程（Tacit Knowledge）和设计行业 Evals 的领域，前沿实验室无暇重度交付。</li>
+<li><strong>传统 SaaS 反击</strong>：Salesforce、ServiceNow、Workday 依托核心记录系统（System of Record）推行内嵌 Agent，但在范式重构的新品类中仍落后于 AI 原生初创（AI 原生占应用支出 77%）。</li>
+</ul>
+<hr />
+<h2 id="ue">五、商业模式与单位经济（UE）</h2>
+<ul>
+<li><strong>定价范式转移</strong>：由传统 Per-seat 全面转向 <strong>混合按量/按结果收费（Outcome-based / Consumption Pricing）</strong>（ICONIQ 2026）。</li>
+<li><strong>UE 关键观察</strong>：Agent 请求中 Prompt Cache 读取占比可达 95%+，将前沿模型混合单价拉低至 ~0.70 美元/百万 Token（Menlo 2026），但多步推理重试与 FDE 前线部署人力仍是影响毛利率的两大关键变量。</li>
+</ul>
+<hr />
+<h2 id="_5">六、中美核心创业公司进展差异矩阵</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>玩家</th>
+<th>地域</th>
+<th>切入场景</th>
+<th>商业化与产品特征</th>
+<th>核心壁垒 vs 隐忧</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cursor / Cognition / Factory / Lovable</strong></td>
+<td>US/EU</td>
+<td>AI 编程与自主开发</td>
+<td>独立编程生态达 101 亿美元；Factory 连续 6 个月环比翻倍；Lovable 月新建仓库超 GitHub 全体</td>
+<td>极致产品速度与工作流重构 vs 面临 Claude Code/Codex 持续向上挤压</td>
+</tr>
+<tr>
+<td><strong>Sierra / Decagon / Serval / Clay</strong></td>
+<td>US</td>
+<td>客服（27 亿）/ IT（16 亿）/ 销售（14 亿）</td>
+<td>深度引入 FDE 沉淀客户业务规则，跑通按解决量收费与端到端闭环</td>
+<td>业务闭环强、客户粘性高 vs 交付人力偏重影响软件毛利</td>
+</tr>
+<tr>
+<td><strong>阿里企业 AI / 字节扣子与豆包生态 / 国内垂直 Agent 初创</strong></td>
+<td>CN</td>
+<td>办公协同、电商客服、工业与出海 Agent</td>
+<td>2026 年底大厂去 BU 化收拢 Agent 入口；国内受益于地方“词元券”与国产低价开源模型</td>
+<td>模型调用成本极低、移动与电商场景丰富 vs 国内传统企业 SaaS 付费意愿偏低，倒逼初创出海或转向按结果分成</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="delta-anchors">七、既有核心假设与日报比对锚点（Delta Anchors）</h2>
+<ol>
+<li><strong>假设 H1（跨出编程孤岛）</strong>：目前 76% 应用支出集中在编程与聊天助手；若客服、IT、财务、法务、供应链等领域连续出现年化收入破 5 亿美元的独立 Agent 标杆，说明验证闭环已成功复制至通用商业世界。</li>
+<li><strong>假设 H2（FinOps 与成本可控）</strong>：77% CFO 遭遇 Agent 预算失控；若出现能自动路由“前沿闭源+开源权重”、管控 Token 预算上限的企业级 Agent FinOps 平台爆发，将加速大企业全面放量。</li>
+<li><strong>假设 H3（FDE 人力杠杆）</strong>：若 Agent 仿真测试平台（如自动把历史工单转成评测沙箱）显著降低 FDE 交付人力占比，垂直 Agent 创业公司毛利率将重回 75%+ 软件估值区间。</li>
+</ol></article>
+  </main>
+
+  <footer class="site-footer">
+    AI 一级市场创投投研智能体 · AI Core / AI4S / AI4SS · 静态门户自动构建于 2026-12-17 10:26
+  </footer>
+
+  
+  <button class="toc-fab" id="tocFab" type="button">📑 目录</button>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="本页目录">
+    <div class="toc-title">本页速览导航</div>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+  
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+    <img id="lightboxImg" src="" alt="放大预览" />
+  </div>
+
+  <script>
+    // 暗亮主题切换
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("ai_vc_theme", next);
+      });
+    })();
+
+    // 自动构建手机端目录抽屉
+    (function () {
+      var fab = document.getElementById("tocFab");
+      var drawer = document.getElementById("tocDrawer");
+      var list = document.getElementById("tocList");
+      if (!fab || !drawer || !list) return;
+      var headings = document.querySelectorAll(".prose h2, .prose h3");
+      if (!headings.length) {
+        fab.style.display = "none";
+        return;
+      }
+      headings.forEach(function (h, i) {
+        if (!h.id) h.id = "sec-" + (i + 1);
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-h3";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", function () { drawer.classList.remove("open"); });
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      fab.addEventListener("click", function () { drawer.classList.toggle("open"); });
+      document.addEventListener("click", function (e) {
+        if (!drawer.contains(e.target) && e.target !== fab) drawer.classList.remove("open");
+      });
+    })();
+
+    // 点击图表放大查看
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lightboxImg");
+      if (!lb || !lbImg) return;
+      document.querySelectorAll(".prose img, .visual-card img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          lbImg.src = img.src;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+    })();
+  </script>
+
+  
+</body>
+</html>
